@@ -1,10 +1,28 @@
-1. Project abstract
+## Project Requirements and Specification
 
-2. Customer
+**Project Requirements and Specification**<br />
+(Borrowed and Adapted from UCB CS169)
 
-3. Competitive Landscape
+Tutoring Machine<br />
+Requirements and Specification Document<br />
+09/28/2019, version 1.0
 
-4. User Stories
+# 1. Project abstract
+Tutoring Machine is automatic system for matching tutoring, and it is expected to greatly automizes tasks for both operator and user side. It consists of three main functions. First, Tutoring Machine provides appropriate matches between tutors and tutees. Based on information provided by both sides, Tutoring Machine finds the best choice. The condition includes time schedule, geographical distance, and tutor’s academic background. Second, Tutoring Machine also provides adequate guideline of tutoring fee for both sides. If their distance is longer, their price would be more expensive to compensate their effort. Usually, the bargain is important part and it can be weary task as financial conflicts are involved. Third, Tutoring Machine reduces great amount of effort from service operator. As the service requires personal documents such as certificate, someone needs to identify and verify them. Here, tutors just upload their scanned documents, and the service will help organize tutors’ file. Computer vision comes into the task, and reads the texts and its composition. If it cannot find the name of university or its composition is not properly ordered, it considers the document counterfeit and rejects registration as a tutor Otherwise, it will grant the permission to the user.
+
+# 2. Customer
+The possible customer can be divided into three types. 
+Tutees are people, or groups of people who wish to be taught by proper tutor. They usually become frustrated by flooding list of tutors, which might lead to a panic decision.
+Tutors are defined as personal, non-professional people, who are willing to teach in part-time. They have their own schedule such as study. Therefore they wish their tutoring would not interrupt their prior task.
+Service operators are people who run the tutor-tutee matching service. They want to provide reliable information to sustain their services. As tutors' personal information greatly affects their service quality, they have to check documents tutors have sent, and check manually if they are forged.
+
+# 3. Competitive Landscape
+Even today, lots of the services features from early web-service era. Usually they are run in primitive board system, where tutees post the recruit for their personal tutor. Identifying and verifying certificates needs to be handled by service staffs. Those manual works can be prone to leak and done only when staffs have spare time to take. 
+Tutoring Machine is a game changer and it can reform the former age-old matching system.
+First, the system itself can check the conditions given by tutors and find the most appropriate tutee. In existing systems, tutors are listed in a simple latest first order. It is way harder to find the tutor in their location, teaching what they want to learn, and even in the right spot of schedule. In Tutoring Machine, it is planned to suggest the best option for tutees.
+Second, for system operators, current system forces them to do manual work, distracting them from concentrating real task. In almost every similar webpage, it requires tutors to hand in their documents, such as certificate. However, it should be sent by mail or tutors should bring it to the operator. Not only is this task cumbersome for tutors, but this is also a bothering routine for system operators. Tutoring Machine just requires tutors to send their scanned image of documents, and it would be handled by computer vision to read and verify.
+
+# 4. User Stories
 
 Feature: Sign up as a tutor
 	As a tutor
@@ -55,4 +73,4 @@ Feature: Authenticate documents
 	I want to authenticate tutors’ certificates automatically
 	So that I can manage tutors’ documents real-time without employee to handle
 
-5. interface sketch
+# 5. interface sketch
