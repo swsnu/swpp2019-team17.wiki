@@ -5,6 +5,7 @@
 3. Competitive Landscape
 
 4. User Stories
+
 Feature: Sign up as a tutor
 	As a tutor
 	I want to sign up
