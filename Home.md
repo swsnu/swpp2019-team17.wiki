@@ -22,7 +22,7 @@ Tutoring Machine is a game changer and it can reform the former age-old matching
 First, the system itself can check the conditions given by tutors and find the most appropriate tutee. In existing systems, tutors are listed in a simple latest first order. It is way harder to find the tutor in their location, teaching what they want to learn, and even in the right spot of schedule. In Tutoring Machine, it is planned to suggest the best option for tutees.
 Second, for system operators, current system forces them to do manual work, distracting them from concentrating real task. In almost every similar webpage, it requires tutors to hand in their documents, such as certificate. However, it should be sent by mail or tutors should bring it to the operator. Not only is this task cumbersome for tutors, but this is also a bothering routine for system operators. Tutoring Machine just requires tutors to send their scanned image of documents, and it would be handled by computer vision to read and verify.
 
-# 4. User Stories
+### 4. User Stories
 
 Feature: Sign up as a tutor
 	As a tutor
@@ -73,4 +73,4 @@ Feature: Authenticate documents
 	I want to authenticate tutors’ certificates automatically
 	So that I can manage tutors’ documents real-time without employee to handle
 
-# 5. interface sketch
+### 5. interface sketch
