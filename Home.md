@@ -74,3 +74,4 @@ Feature: Authenticate documents
 	So that I can manage tutors’ documents real-time without employee to handle
 
 ### 5. interface sketch
+[[images/sketch.png]]
