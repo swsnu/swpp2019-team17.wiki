@@ -118,4 +118,4 @@ Feature: Authenticate documents
 
 ### 5. interface sketch
 [[images/sketch.png]]
-[[images/01.png]]
+[[images/01.jpg]]
