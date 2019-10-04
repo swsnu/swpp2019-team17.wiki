@@ -117,5 +117,5 @@ Feature: Authenticate documents
 	So that I can manage tutors’ documents real-time without employee to handle
 
 ### 5. interface sketch
-[[images/sketch.png]]
 [[images/01.jpg]]
+[[images/02.jpg]]
