@@ -34,8 +34,8 @@ Second, for system operators, current system forces them to do manual work, dist
 > Feature: Sign up as a tutor
 
 Actors: Tutor<br/>
-Precondition: No Precondition<br/>
-Trigger: User(the tutor) clicks "sign up" button<br/>
+Precondition: No Precondition <br/>
+Trigger: User(the tutor) clicks "sign up" button <br/>
 
 #### Scenario:
  1. Sign up page displays list of blanks to fill in which are personal informations(name,age, level of       education,schedule), ID and certificate.
@@ -46,14 +46,14 @@ Trigger: User(the tutor) clicks "sign up" button<br/>
  1. User does not input proper information(ID duplication, text on age ... etc)
  2. User uploaded wrong certificate file
 
- Acceptance Test:
+Acceptance Test:
 The user filled out all the list and certificate.
 When the user clicks "sign up" button, then the user should see "completed"
  
 > Feature: Sign up as a tutee
 
-Actors: Tutee or parents of tutee<br/>
-Precondition: No Precondition<br/>
+Actors: Tutee or parents of tutee <br/>
+Precondition: No Precondition <br/>
 Trigger: User(the tutee or parents) clicks "sign up" button
 
 #### Scenario:
@@ -85,7 +85,6 @@ Trigger: User(the tutee or the tutor) clicks "sign in" button
 #### Acceptance Test:
 The user entered the ID and password.
 When the user clicks "sign in" button, then the user should see tutor's page or customer's page.
-
 
 //
 Feature: Find tutors with various conditions
