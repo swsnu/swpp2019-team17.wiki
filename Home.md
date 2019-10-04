@@ -23,7 +23,7 @@ Second, for system operators, current system forces them to do manual work, dist
 
 ### 4. User Stories
 //
-Feature: Sign up as a tutor
+> Feature: Sign up as a tutor
 
  Actors: Tutor
 
@@ -44,7 +44,7 @@ Feature: Sign up as a tutor
 The user filled out all the list and certificate.
 When the user clicks "sign up" button, then the user should see "completed"
  
-Feature: Sign up as a tutee
+> Feature: Sign up as a tutee
 
  Actors: Tutee or parents of tutee
 
@@ -64,7 +64,7 @@ Exceptions:
 The user filled out all the list.
 When the user clicks "sign up" button, then the user should see "completed"
 
-Feature: Sign in
+> Feature: Sign in
 
  Actors: Tutee or parents of tutee or tutor.
 
