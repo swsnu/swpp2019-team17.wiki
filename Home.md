@@ -24,39 +24,39 @@ Second, for system operators, current system forces them to do manual work, dist
 ### 4. User Stories
 //
 Feature: Sign up as a tutor
-Actors: Tutor
-Precondition: No Precondition
-Trigger: User(the tutor) clicks "sign up" button
-Scenario:
+ Actors: Tutor
+ Precondition: No Precondition
+ Trigger: User(the tutor) clicks "sign up" button
+ Scenario:
  1. Sign up page displays list of blanks to fill in which are personal informations(name,age, level of       education,schedule), ID and certificate.
  2. User fills the blanks, upload the certificate and mark some schedules on timetable
  3. After the test of certificate, User clicks "sign up" button
-Exceptions:
+ Exceptions:
  1. User does not input proper information(ID duplication, text on age ... etc)
  2. User uploaded wrong certificate file
-Acceptance Test:
+ Acceptance Test:
 The user filled out all the list and certificate.
 When the user clicks "sign up" button, then the user should see "completed"
  
 Feature: Sign up as a tutee
-Actors: Tutee or parents of tutee
-Precondition: No Precondition
-Trigger: User(the tutee or parents) clicks "sign up" button
-Scenario:
- 1. Sign up page displays list of blanks to fill in which are personal informations(name,age, level of       education,schedule), ID and certificate.
+ Actors: Tutee or parents of tutee
+ Precondition: No Precondition
+ Trigger: User(the tutee or parents) clicks "sign up" button
+ Scenario:
+ 1. Sign up page displays list of blanks to fill in which are personal informations(name,age, level of        education,schedule), ID and certificate.
  2. User fills the blanks, upload the certificate and mark some schedules on timetable
  3. After the test of certificate, User clicks "sign up" button
 Exceptions:
  1. User does not input proper information(ID duplication, text on age ... etc)
-Acceptance Test:
+ Acceptance Test:
 The user filled out all the list.
 When the user clicks "sign up" button, then the user should see "completed"
 
 Feature: Sign in
-Actors: Tutee or parents of tutee or tutor.
-Precondition: User has signed up.
-Trigger: User(the tutee or the tutor) clicks "sign in" button
-Scenario:
+ Actors: Tutee or parents of tutee or tutor.
+ Precondition: User has signed up.
+ Trigger: User(the tutee or the tutor) clicks "sign in" button
+ Scenario:
  1. log-in page displays blanks for ID and password.
  2. User enters ID and password and clicks "sign in" button
 Exceptions:
