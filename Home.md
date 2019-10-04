@@ -22,27 +22,19 @@ First, the system itself can check the conditions given by tutors and find the m
 Second, for system operators, current system forces them to do manual work, distracting them from concentrating real task. In almost every similar webpage, it requires tutors to hand in their documents, such as certificate. However, it should be sent by mail or tutors should bring it to the operator. Not only is this task cumbersome for tutors, but this is also a bothering routine for system operators. Tutoring Machine just requires tutors to attach their scanned image of documents, and it would be handled by computer vision to read and verify.
 
 ### 4. User Stories
-
+//
 Feature: Sign up as a tutor
-	As a tutor
-	I want to sign up
-	So that I can be listed on tutee’s recommendation list
+
 
 Feature: Sign up as a tutee
-	As a tutee
-	I want to sign up
-	So that I can get tutors recommendation
+
 
 Feature: Sign in
-	As a tutor
-	I want to sign in
-	So that I can check my message or update my profile and schedule
+
 
 Feature: Sign in
-	As a tutee
-	I want to sign in
-	So that I can get recommendation of tutors
 
+//
 Feature: Find tutors with various conditions
 	As a tutee
 	I want to find tutors considering subject, academical background, price, location, etc.
