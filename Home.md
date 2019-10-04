@@ -85,11 +85,10 @@ Trigger: User(the tutee or the tutor) clicks "sign in" button
 #### Acceptance Test:
 The user entered the ID and password.
 When the user clicks "sign in" button, then the user should see tutor's page or customer's page.
-
-> Feature: Upload schedule
+> Feature: Upload Schedule
 
 #### Actors:
-Tutee or Tutor <br/>
+Tutee or Tutor<br/>
 #### Precondition:
 Tutee or tutor is signed up<br/>
 #### Trigger: 
@@ -99,6 +98,33 @@ User clicks the ‘Upload Schedule’ button. <br/>
 2. Each cell can be checked by dragging, which can be displayed in distinct color. 
 3. After the user finishes dragging, the map requires the user to provide the geolocational information for the cell.
 
+#### Exceptions:
+The user checks the cells but does not put the geolocation ignoring the map, which results in null value.
+
+#### Acceptance Test:
+Given the user has filled out schedule as the scenario indicates.<br/>
+The user clicks the "Finish" button.<br/>
+Then, a pop-up that tells the schedule is saved should show up, and the schedule chart should be refreshed. 
+
+> Feature: Update Profile
+
+#### Actors:
+Tutee or tutor
+#### Precondition:
+Tutee or tutor is signed up and classified as one of the parties(tutoee & tutor).
+#### Trigger:
+User clicks the 'Update Profile' on their profile.
+#### Scenario:
+1. The page varies as the database provides the variable to distinguish between tutee and tutor.
+2. Both tutee and tutor have 'Delete account', 'Timetable' menus.
+3. Tutee has menu for 'Request tutor'.
+4. Tutor has menus for 'Tutor list'
+#### Exception:
+The user empties the essential items and submits.
+#### Acceptance Test:
+Given the user has filled out all their profiles to update its profile.<br/>
+The user hits the 'Submit' button.<br/>
+Then the user should see "Profile is updated" pop-up, and be redirected to main page.
 #### Exceptions:
 The user checks the cells but does not put the geolocation ignoring the map, which results in null value.
 
