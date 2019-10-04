@@ -5,7 +5,7 @@
 
 Tutoring Machine<br />
 Requirements and Specification Document<br />
-09/28/2019, version 1.0.3
+09/28/2019, version 1.0.31
 
 ***
 
@@ -85,6 +85,25 @@ Trigger: User(the tutee or the tutor) clicks "sign in" button
 #### Acceptance Test:
 The user entered the ID and password.
 When the user clicks "sign in" button, then the user should see tutor's page or customer's page.
+
+> Feature: Upload schedule
+
+#### Actors:
+Tutee or Tutor <br/>
+#### Precondition:
+Tutee or tutor is signed up<br/>
+#### Trigger: 
+User clicks the ‘Upload Schedule’ button. <br/>
+#### Scenario:
+1. The page shows a set of blank squares which consist of time table, and a map from external API next it.
+2. Each cell can be checked by dragging, which can be displayed in distinct color. 
+3. After the user finishes dragging, the map requires the user to provide the geolocational information for the cell.
+
+#### Exceptions:
+The user checks the cells but does not put the geolocation ignoring the map, which results in null value.
+
+#### Acceptance Test:
+Given the user has already filled out schedule as the scenario indicates, the user clicks the "Upload Schedule" button. Then, a pop-up that tells the schedule is saved shows up, and the schedule chart is fixed. 
 
 //
 Feature: Find tutors with various conditions
