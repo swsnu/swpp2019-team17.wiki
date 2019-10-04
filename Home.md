@@ -5,7 +5,7 @@
 
 Tutoring Machine<br />
 Requirements and Specification Document<br />
-09/28/2019, version 1.0.1
+09/28/2019, version 1.0.3
 
 ***
 
