@@ -203,7 +203,7 @@ When tutor has no contact info. Then the tutor should not be listed.
 #### Acceptance Test:
 Given the tutee clicks one of the tutors on the list.<br/>
 Pop-up should come out and tutee can see detailed profile and reviews.<br/>
-Then the tutee click “send message” and tutee can send message to tutor.
+Then the tutee clicks “send message” and tutee can send message to tutor.
 
 > Feature: Accept or decline tutee
 
