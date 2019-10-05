@@ -20,12 +20,12 @@ Tutoring Machine is an automatic system for tutor-matching, and it is expected t
 ### 2. Customer
 The possible customer can be divided into two types. <br/>
 Tutees are people, or groups of people who wish to be taught by proper tutor. They usually become frustrated by flooding list of tutors, which might lead to a panic decision.<br/>
-Tutors are defined as personal, non-professional people, who are willing to teach in part-time. They have their own schedule such as study. Therefore they wish their tutoring would not interrupt their prior task.
+Tutors are defined as personal, non-professional people, who are willing to teach in part-time. They have their own schedule such as study. Therefore, they wish their tutoring would not interrupt their prior task.
 
 ***
 
 ### 3. Competitive Landscape
-Even today, lots of the service features for matching tutor have primitive, early web-service era form. Usually the service such as SeoulIn is operated in old-fashioned board system, where tutees post the recruits for their personal tutor. Also, identifying and verifying certificates needs to be handled by service staffs. Those manual works is cumbersome for tutor as it can be prone to leak and be handled only when staffs have spare time to take. <br/>
+Even today, lots of the service features for matching tutor have primitive, early web-service era form. Usually the service such as SeoulIn is operated in old-fashioned board system, where tutees post the recruits for their personal tutor. Also, identifying and verifying certificates needs to be handled by service staffs. Those manual works are cumbersome for tutor as it can be prone to leak and be handled only when staffs have spare time to take. <br/>
 Tutoring Machine is a game changer and it can reform the former age-old matching system.<br/>
 First, the system itself can check the conditions given by tutors and find the most appropriate tutee. In existing systems, tutors are simply listed in a first-come-last-served order. It is way harder to find the tutor in their location, teaching what they want to learn, and even in the right spot of schedule. In Tutoring Machine, it is planned to suggest the best option for tutees.<br/>
 Second, for system operators, current system forces them to do manual work, distracting them from concentrating real task. In almost every similar webpage, it requires tutors to hand in their documents, such as certificate. However, it should be sent by mail or tutors should bring it to the operator. Not only is this task cumbersome for tutors, but this is also a bothering routine for system operators. Tutoring Machine just requires tutors to attach their scanned image of documents, and it would be handled by computer vision to read and verify.
@@ -43,15 +43,15 @@ Tutee<br/>
 No Precondition is needed<br/>
 
 #### Trigger:
-User(the tutee or parents) clicks on the "Sign up" button on main page
+User (the tutee or parents) clicks on the "Sign up" button on main page
 
 #### Scenario:
  1. The page shows the buttons to choose whether the user wants to register as tutee or tutor
- 2. Sign up page displays the form to fill out where tutee's personal informations(name, age, phone number, schedule) and ID goes in
+ 2. Sign up page displays the form to fill out where tutee's personal information (name, age, phone number, schedule) and ID goes in
  3. The user fills out the form and marks some schedules on timetable
 
 #### Exceptions:
- 1. When the user does not input proper information(Duplicated ID, non-integer value on age ... etc) and clicks "sign up" button, then "should rewrite (informations)" and displays "sign up" page again.
+ 1. When the user does not input proper information (Duplicated ID, non-integer value on age ... etc.) and clicks "sign up" button, then "should rewrite (information)" and displays "sign up" page again.
 
 #### Acceptance Test:
 Given the user has filled out all the form.<br/>
@@ -67,16 +67,16 @@ Tutor<br/>
 No Precondition is needed<br/>
 
 #### Trigger:
-User(the tutor) clicks on the "Sign up" button on main page
+User (the tutor) clicks on the "Sign up" button on main page
 
 #### Scenario:
  1. The page shows the buttons to choose whether the user wants to register as tutee or tutor
- 2. After choosing, sign up page displays the form to fill out where tutor's personal informations(name, age, level of education, schedule) and ID goes in
+ 2. After choosing, sign up page displays the form to fill out where tutor's personal information (name, age, level of education, schedule) and ID goes in
  3. The user fills the blanks, uploads the certificate and marks some schedules on timetable
  4. After the test of certificate, the user clicks "Sign up" button
 
 #### Exceptions:
- 1. When the user does not input proper information(ID duplication, text on age ... etc) and clicks "sign up" button, then page alerts "should rewrite ~~(informations)" and displays "sign up" page again.
+ 1. When the user does not input proper information (ID duplication, text on age ... etc) and clicks "sign up" button, then page alerts "should rewrite ~~(information)" and displays "sign up" page again.
  2. When the user uploads wrong certificate file, then page shows text "unidentified certificate" and nothing happens.
  
 #### Acceptance Test:
@@ -94,7 +94,7 @@ Tutee or tutor
 The user has signed up
 
 #### Trigger:
-User(the tutee or the tutor) clicks on the "Sign in" button
+User (the tutee or the tutor) clicks on the "Sign in" button
 
 #### Scenario:
  1. Log-in page displays input elements for ID and password
@@ -129,7 +129,7 @@ The user checks the cells but does not put the geolocation ignoring the map, whi
 
 #### Acceptance Test:
 Given the user has filled out schedule as the scenario indicates.<br/>
-The user clicks on the the "Finish" button.<br/>
+The user clicks on the "Finish" button.<br/>
 Then, a pop-up that tells the schedule is saved should show up, and the schedule chart should be refreshed. 
 
 > Feature: Update Profile
@@ -138,7 +138,7 @@ Then, a pop-up that tells the schedule is saved should show up, and the schedule
 Tutee or tutor
 
 #### Precondition:
-The tutee or tutor has signed up and classified as one of the parties(tutoee & tutor).
+The tutee or tutor has signed up and classified as one of the parties (tutee & tutor).
 
 #### Trigger:
 User clicks on the 'Update Profile' on their profile.
@@ -201,7 +201,7 @@ User clicks the tutor on the list.
 When tutor has no contact info. Then the tutor should not be listed.
 
 #### Acceptance Test:
-Given the tutee click one of the tutor on the list.<br/>
+Given the tutee click one of the tutors on the list.<br/>
 Pop-up should come out and tutee can see detailed profile and reviews.<br/>
 Then the tutee click “send message” and tutee can send message to tutor.
 
@@ -259,10 +259,10 @@ Team members has discussed the future plan for features, and agreed with idea th
 
 For further sprints, these are the additional features to add and expand user stories:
 #### 1. Kakaotalk message system.
-Not only using message system which our page provides, we can add kakaotalk message system.
+Not only using message system which our page provides, we can add Kakaotalk message system.
 
 #### 2. Additional payment system.
-For now we only provide the payment system by acount transfer. However we might implement more payment system(card payment, kakaopay, naverpay).
+For now we only provide the payment system by account transfer. However we might implement more payment system(card payment, Kakaopay, Naverpay).
 
 #### 3. Sending notification
 In present iteration, tutee and tutor should check their matches through profile page. By adding notification system, they can be announced that they have got their responses without checking profile manually.
