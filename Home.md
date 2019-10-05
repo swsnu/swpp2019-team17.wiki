@@ -258,11 +258,14 @@ Given the tutee clicked “lesson lists” on the profile page.<br/>
 Tutee should see tuition fee and period of each lesson and whether it is paid or not.<br/>
 If the class is not paid, then the user should see the fee and where he or she should send money.
 
-### 5. Discussion for future iterations
+### 5. Iteration Plan
+For our further sprints, we can provide additional features.
+#### 1. kakaotalk message system.
+Not only using message system which our page provides, we can add kakaotalk message system.
 
-#### kakaotalk message system
+#### 2. additional payment system.
+For now we only provide the payment system by acount transfer, we can implements more payment system(card payment, kakaopay, naverpay).
 
-#### additional payment system.
 
 ### 6. interface sketch
 [[images/01edit.png]]
