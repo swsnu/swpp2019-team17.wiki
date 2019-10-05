@@ -51,7 +51,7 @@ User(the tutee or parents) clicks on the "Sign up" button on main page
  3. The user fills out the form and marks some schedules on timetable
 
 #### Exceptions:
- 1. The user does not input proper information(Duplicated ID, non-integer value on age ... etc)
+ 1. When the user does not input proper information(Duplicated ID, non-integer value on age ... etc) and clicks "sign up" button, then "should rewrite ~~(informations)" and displays "sign up" page again.
 
 #### Acceptance Test:
 Given the user has filled out all the form.<br/>
@@ -76,9 +76,9 @@ User(the tutor) clicks on the "Sign up" button on main page
  4. After the test of certificate, the user clicks "Sign up" button
 
 #### Exceptions:
- 1. The user does not input proper information(ID duplication, text on age ... etc)
- 2. The user uploads wrong certificate file
-
+ 1. When the user does not input proper information(ID duplication, text on age ... etc) and clicks "sign up" button, then page alerts "should rewrite ~~(informations)" and displays "sign up" page again.
+ 2. When the user uploads wrong certificate file, then page shows text "unidentified certificate" and nothing happens.
+ 
 #### Acceptance Test:
 Given the user has filled out all the form and certificate.<br/>
 When the user clicks on the "Sign up" button,<br/>
@@ -229,6 +229,12 @@ Given the tutee clicked “lesson lists” on the profile page.<br/>
 Tutee should see tuition fee and period of each lesson and whether it is paid or not.<br/>
 If the class is not paid, then the user should see the fee and where he or she should send money.
 
-### 5. interface sketch
+### 5. Discussion for future iterations
+
+#### kakaotalk message system
+
+#### additional payment system.
+
+### 6. interface sketch
 [[images/01edit.png]]
 [[images/02edit.png]]
