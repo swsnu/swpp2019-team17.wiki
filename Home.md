@@ -76,7 +76,7 @@ User (the tutor) clicks on the "Sign up" button on main page
  4. After the test of certificate, the user clicks "Sign up" button
 
 #### Exceptions:
- 1. When the user does not input proper information (ID duplication, text on age ... etc) and clicks "sign up" button, then page alerts "should rewrite ~~(information)" and displays "sign up" page again.
+ 1. When the user does not input proper information (ID duplication, text on age ... etc.) and clicks "sign up" button, then page alerts "should rewrite ~~(information)" and displays "sign up" page again.
  2. When the user uploads wrong certificate file, then page shows text "unidentified certificate" and nothing happens.
  
 #### Acceptance Test:
@@ -201,7 +201,7 @@ User clicks the tutor on the list.
 When tutor has no contact info. Then the tutor should not be listed.
 
 #### Acceptance Test:
-Given the tutee click one of the tutors on the list.<br/>
+Given the tutee clicks one of the tutors on the list.<br/>
 Pop-up should come out and tutee can see detailed profile and reviews.<br/>
 Then the tutee click “send message” and tutee can send message to tutor.
 
@@ -255,14 +255,14 @@ Tutee should see tuition fee and period of each lesson and whether it is paid or
 If the class is not paid, then the user should see the fee and where he or she should send money.
 
 ### 5. Iteration Plan
-Team members has discussed the future plan for features, and agreed with idea that features below are worth considering implementation
+Team members has discussed the plan for additional features, and agreed with idea that features below are worth considering implementation
 
 For further sprints, these are the additional features to add and expand user stories:
 #### 1. Kakaotalk message system.
 Not only using message system which our page provides, we can add Kakaotalk message system.
 
 #### 2. Additional payment system.
-For now we only provide the payment system by account transfer. However we might implement more payment system(card payment, Kakaopay, Naverpay).
+For now, we only provide the payment system by account transfer. However, we might implement more payment system (card payment, Kakaopay, Naverpay).
 
 #### 3. Sending notification
 In present iteration, tutee and tutor should check their matches through profile page. By adding notification system, they can be announced that they have got their responses without checking profile manually.
