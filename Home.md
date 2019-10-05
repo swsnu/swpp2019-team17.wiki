@@ -1,3 +1,6 @@
+Tutoring Machine, Automate Your Matching for Tutoring
+=====================================================
+
 ## Project Requirements and Specification
 
 **Project Requirements and Specification**<br />
@@ -5,12 +8,12 @@
 
 Tutoring Machine<br />
 Requirements and Specification Document<br />
-09/28/2019, version 1.0.31
+09/28/2019, version 1.0.33
 
 ***
 
 ### 1. Project abstract
-Tutoring Machine is automatic system for matching tutoring, and it is expected to automizes great portion of tasks for both operator and user side. It consists of three main functions. First, Tutoring Machine provides appropriate matches between tutors and tutees. Based on information provided by both sides, Tutoring Machine finds the best choice. The condition includes time schedule, geographical distance, and tutor’s academic background. Second, Tutoring Machine also provides adequate guideline of tutoring fee for both sides. If their distance is longer, their price would be more expensive to compensate their effort. Usually, the bargain is important part and it can be weary task as financial conflicts are involved. Third, Tutoring Machine reduces great amount of effort from service operator. As the service requires personal documents such as certificate, someone needs to identify and verify them. Here, tutors just upload their scanned documents, and the service will help organize tutors’ file. Computer vision comes into the task, and reads the texts and its composition. If it cannot find the name of university or its composition is not properly ordered, it considers the document counterfeit and rejects registration as a tutor Otherwise, it will grant the permission to the user.
+Tutoring Machine is an automatic system for tutor-matching, and it is expected to automize great portion of tasks for both operator and user side. It consists of three main functions. First, Tutoring Machine provides appropriate matches between tutors and tutees. Based on information provided by both sides, Tutoring Machine suggests the optimized choices. The condition includes time schedule, geolocational distance, and tutor’s academic background. Second, Tutoring Machine also provides adequate guideline of tutoring fee for both sides. Usually, the bargain is important part and it can be weary task as financial conflicts are involved. Tutoring Machine provides standard fee through various conditions. For example, if distance between them is longer, their price would be more expensive to compensate their effort. Third, Tutoring Machine reduces great amount of effort from service operator. As the service requires personal documents such as certificate, someone needs to identify and verify them. Through Tutoring Machine, tutors just upload their scanned documents, and the service will help organize tutors’ file. Computer vision comes into the task and reads the texts and its composition. By Microsoft Azure Computer Vision API, it detects the name of the university and other meaningful texts, and automatically saves it into tutors’ profile.
 
 ***
 
@@ -22,14 +25,33 @@ Tutors are defined as personal, non-professional people, who are willing to teac
 ***
 
 ### 3. Competitive Landscape
-Even today, lots of the service features have primitive, early web-service era form. Usually the service such as SeoulIn is operated in old-fashioned board system, where tutees post the recruit for their personal tutor. Identifying and verifying certificates needs to be handled by service staffs. Those manual works can be prone to leak and be handled only when staffs have spare time to take. <br/>
+Even today, lots of the service features for matching tutor have primitive, early web-service era form. Usually the service such as SeoulIn is operated in old-fashioned board system, where tutees post the recruits for their personal tutor. Also, identifying and verifying certificates needs to be handled by service staffs. Those manual works is cumbersome for tutor as it can be prone to leak and be handled only when staffs have spare time to take. <br/>
 Tutoring Machine is a game changer and it can reform the former age-old matching system.<br/>
-First, the system itself can check the conditions given by tutors and find the most appropriate tutee. In existing systems, tutors are listed in a simple latest first order. It is way harder to find the tutor in their location, teaching what they want to learn, and even in the right spot of schedule. In Tutoring Machine, it is planned to suggest the best option for tutees.<br/>
+First, the system itself can check the conditions given by tutors and find the most appropriate tutee. In existing systems, tutors are simply listed in a first-come-last-served order. It is way harder to find the tutor in their location, teaching what they want to learn, and even in the right spot of schedule. In Tutoring Machine, it is planned to suggest the best option for tutees.<br/>
 Second, for system operators, current system forces them to do manual work, distracting them from concentrating real task. In almost every similar webpage, it requires tutors to hand in their documents, such as certificate. However, it should be sent by mail or tutors should bring it to the operator. Not only is this task cumbersome for tutors, but this is also a bothering routine for system operators. Tutoring Machine just requires tutors to attach their scanned image of documents, and it would be handled by computer vision to read and verify.
 
 ***
 
 ### 4. User Stories
+
+> Feature: Sign up as a tutee
+
+Actors: Tutee or parents of tutee <br/>
+Precondition: No Precondition <br/>
+Trigger: User(the tutee or parents) clicks "sign up" button
+
+#### Scenario:
+ 1. The page shows the buttons to choose whether the user wants to register as tutee or tutor
+ 2. Sign up page displays the form to fill where tutee's personal informations(name,age, level of        education,schedule), and ID goes in.
+ 3. User fills the form and marks some schedules on timetable
+
+#### Exceptions:
+ 1. User does not input proper information(ID duplication, text on age ... etc)
+
+#### Acceptance Test:
+Given The user has filled out all the form.<br/>
+When the user clicks "sign up" button,<br/>
+then the user should see "completed"
 
 > Feature: Sign up as a tutor
 
@@ -38,34 +60,17 @@ Precondition: No Precondition <br/>
 Trigger: User(the tutor) clicks "sign up" button <br/>
 
 #### Scenario:
- 1. Sign up page displays list of blanks to fill in which are personal informations(name,age, level of       education,schedule), ID and certificate.
- 2. User fills the blanks, upload the certificate and mark some schedules on timetable
- 3. After the test of certificate, User clicks "sign up" button
+ 1. The page shows the buttons to choose whether the user wants to register as tutee or tutor
+ 2. Sign up page displays the form to fill where tutee's personal informations(name,age, level of        education,schedule), and ID goes in.
+ 3. User fills the blanks, upload the certificate and mark some schedules on timetable
+ 4. After the test of certificate, User clicks "sign up" button
 
 #### Exceptions:
  1. User does not input proper information(ID duplication, text on age ... etc)
- 2. User uploaded wrong certificate file
+ 2. User uploads wrong certificate file
 
 Acceptance Test:
 The user filled out all the list and certificate.
-When the user clicks "sign up" button, then the user should see "completed"
- 
-> Feature: Sign up as a tutee
-
-Actors: Tutee or parents of tutee <br/>
-Precondition: No Precondition <br/>
-Trigger: User(the tutee or parents) clicks "sign up" button
-
-#### Scenario:
- 1. Sign up page displays list of blanks to fill in which are personal informations(name,age, level of        education,schedule), ID and certificate.
- 2. User fills the blanks, upload the certificate and mark some schedules on timetable
- 3. After the test of certificate, User clicks "sign up" button
-
-#### Exceptions:
- 1. User does not input proper information(ID duplication, text on age ... etc)
-
-#### Acceptance Test:
-The user filled out all the list.
 When the user clicks "sign up" button, then the user should see "completed"
 
 > Feature: Sign in
