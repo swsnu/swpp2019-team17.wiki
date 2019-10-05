@@ -8,7 +8,7 @@ Tutoring Machine, Automate Your Matching for Tutoring
 
 Tutoring Machine<br />
 Requirements and Specification Document<br />
-10/05/2019, version 1.0.36
+09/28/2019, version 1.0.35
 
 ***
 
@@ -36,96 +36,90 @@ Second, for system operators, current system forces them to do manual work, dist
 
 > Feature: Sign up as a tutee
 
-Actors: Tutee<br/>
-Precondition: No Precondition <br/>
-Trigger: User(the tutee or parents) clicks "Sign up" button on main page
+#### Actors:
+Tutee<br/>
+
+#### Precondition:
+No Precondition is needed<br/>
+
+#### Trigger:
+User(the tutee or parents) clicks on the "Sign up" button on main page
 
 #### Scenario:
  1. The page shows the buttons to choose whether the user wants to register as tutee or tutor
  2. Sign up page displays the form to fill out where tutee's personal informations(name, age, phone number, schedule) and ID goes in
- 3. User fills out the form and marks some schedules on timetable
+ 3. The user fills out the form and marks some schedules on timetable
 
 #### Exceptions:
- 1. User does not input proper information(Duplicated ID, non-integer value on age ... etc)
+ 1. The user does not input proper information(Duplicated ID, non-integer value on age ... etc)
 
 #### Acceptance Test:
-Given The user has filled out all the form.<br/>
-When the user clicks "Sign up" button,<br/>
+Given the user has filled out all the form.<br/>
+When the user clicks on the "Sign up" button,<br/>
 then the user should see "Completed" message.
 
 > Feature: Sign up as a tutor
 
-Actors: Tutor<br/>
-Precondition: No Precondition <br/>
-Trigger: User(the tutor) clicks "Sign up" button on main page
+#### Actors:
+Tutor<br/>
+
+#### Precondition:
+No Precondition is needed<br/>
+
+#### Trigger:
+User(the tutor) clicks on the "Sign up" button on main page
 
 #### Scenario:
  1. The page shows the buttons to choose whether the user wants to register as tutee or tutor
- 2. Sign up page displays the form to fill out where tutor's personal informations(name, age, level of education, schedule) and ID goes in
+ 2. After choosing, sign up page displays the form to fill out where tutor's personal informations(name, age, level of education, schedule) and ID goes in
  3. The user fills the blanks, uploads the certificate and marks some schedules on timetable
  4. After the test of certificate, the user clicks "Sign up" button
 
 #### Exceptions:
- 1. User does not input proper information(ID duplication, text on age ... etc)
- 2. User uploads wrong certificate file
+ 1. The user does not input proper information(ID duplication, text on age ... etc)
+ 2. The user uploads wrong certificate file
 
 #### Acceptance Test:
-Given The user has filled out all the form and certificate.<br/>
-When the user clicks "Sign up" button,<br/>
+Given the user has filled out all the form and certificate.<br/>
+When the user clicks on the "Sign up" button,<br/>
 then the user should see "Completed" message.
 
-> Feature: Authenticate ID or certificate
-
-#### Actors:
-Tutor
-
-#### Precondition:
-Tutor is signing up or updating profile.
-
-#### Trigger:
-User clicks the “submit certificate” button.
-
-#### Scenario:
-1. Tutor can upload ID or certificate through image file.
-2. It is checked automatically.
-3. If the ID or certificate is rejected, tutor can make an objection, then it will be checked manually.
-
-#### Exception:
-The user empties the essential inputs and submits.
-
-#### Acceptance Test:
-Given the tutor submitted ID or certificate.<br/>
-The user hits the 'Submit' button.<br/>
-Then the user should see whether it is accepted or not.<br/>
-If it is not accpeted, the user can make objection then it will be checked manually.
 
 > Feature: Sign in
 
-Actors: Tutee or tutor<br/>
-Precondition: The user has signed up<br/>
-Trigger: User(the tutee or the tutor) clicks "Sign in" button
+#### Actors:
+Tutee or tutor<br/>
+
+#### Precondition:
+The user has signed up<br/>
+
+#### Trigger:
+User(the tutee or the tutor) clicks on the "Sign in" button
 
 #### Scenario:
- 1. log-in page displays input elements for ID and password
- 2. User enters ID and password and clicks "Sign in" button
+ 1. Log-in page displays input elements for ID and password
+ 2. The user enters ID and password and clicks "Sign in" button
 
 #### Exceptions:
- 1. User enters wrong password
- 2. User enters wrong ID
+ 1. The user enters wrong password
+ 2. The user enters wrong ID
 
 #### Acceptance Test:
 Given the user entered the ID and password.<br/>
-When the user clicks "Sign in" button, <br/>
+When the user clicks on the "Sign in" button, <br/>
 then the user should see tutor's page or customer's page.
 
 > Feature: Upload Schedule
 
 #### Actors:
 Tutee or Tutor<br/>
+
 #### Precondition:
-Tutee or tutor has signed up<br/>
+The tutee or tutor has signed up<br/>
+
 #### Trigger: 
-User clicks the ‘Upload Schedule’ button. <br/>
+User clicks on the ‘Upload Schedule’ button. <br/>
+
 #### Scenario:
 1. The page shows a set of blank squares which consist of time table, and a map from external API next it
 2. Each cell can be checked by dragging, which can be displayed in distinct color
@@ -136,7 +130,7 @@ The user checks the cells but does not put the geolocation ignoring the map, whi
 
 #### Acceptance Test:
 Given the user has filled out schedule as the scenario indicates.<br/>
-The user clicks the "Finish" button.<br/>
+The user clicks on the the "Finish" button.<br/>
 Then, a pop-up that tells the schedule is saved should show up, and the schedule chart should be refreshed. 
 
 > Feature: Update Profile
@@ -145,18 +139,18 @@ Then, a pop-up that tells the schedule is saved should show up, and the schedule
 Tutee or tutor
 
 #### Precondition:
-Tutee or tutor has signed up and classified as one of the parties(tutoee & tutor).
+The tutee or tutor has signed up and classified as one of the parties(tutoee & tutor).
 
 #### Trigger:
-User clicks the 'Update Profile' on their profile.
+User clicks on the 'Update Profile' on their profile.
 
 #### Scenario:
-1. The page varies as the database provides the variable to distinguish between tutee and tutor.
-2. Both tutee and tutor have 'Delete account', 'Timetable' menus.
-3. Tutee has menu for 'Request tutor'.
-4. Tutor has menus for 'Tutor list'
+ 1. The page varies as the database provides the variable to distinguish between tutee and tutor.
+ 2. Both tutee and tutor have 'Delete account', 'Timetable' menus.
+ 3. Tutee has menu for 'Request tutor'.
+ 4. Tutor has menus for 'Tutor list'
 
-#### Exception:
+#### Exceptions:
 The user empties the essential inputs and submits.
 
 #### Acceptance Test:
