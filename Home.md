@@ -13,7 +13,7 @@ Requirements and Specification Document<br />
 ***
 
 ### 1. Project abstract
-Tutoring Machine is an automatic system for tutor-matching, and it is expected to automate great portion of tasks for both operator and user side. It consists of three main functions. First, Tutoring Machine provides appropriate matches between tutors and tutees. Based on information provided by both sides, Tutoring Machine suggests the optimized choices. The condition includes time schedule, geolocational distance, and tutor’s academic background. Second, Tutoring Machine also provides adequate guideline of tutoring fee for both sides. Usually, the bargain is important part and it can be weary task as financial conflicts are involved. Tutoring Machine provides standard fee through various conditions. For example, if distance between them is longer, their price would be more expensive to compensate their effort. Third, Tutoring Machine reduces great amount of effort from service operator. As the service requires personal documents such as certificate, someone needs to identify and verify them. Through Tutoring Machine, tutors just upload their scanned documents, and the service will help organize tutors’ file. Computer vision comes into the task and reads the texts and its composition. By Microsoft Azure Computer Vision API, it detects the name of the university and other meaningful texts, and automatically saves it into tutors’ profile.
+Tutoring Machine is an automatic system for tutor-matching, and it is expected to automate great portion of tasks for both operator and user side. It consists of three main functions. First, Tutoring Machine provides appropriate matches between tutors and tutees. Based on information provided by both sides, Tutoring Machine suggests the optimized choices. The condition includes time schedule, geolocational distance, and tutor’s academic background. Second, Tutoring Machine also provides adequate guideline of tutoring fee for both sides. Usually, the bargain is important part and it can be weary task as financial conflicts are involved. Tutoring Machine provides standard fee through various conditions. For example, if distance between them is longer, their price would be more expensive to compensate their effort. Third, Tutoring Machine reduces great amount of effort from service operator. As the service requires personal documents such as certificate, it is required to be identified and verified. Through Tutoring Machine, tutors just upload their scanned documents, and the service will help organize tutors’ file. Tutoring Machine can read the image and let the documents verified automatically. More specifically, by Microsoft Azure Computer Vision API, Tutoring Machine detects the name of the university and other meaningful texts, and automatically saves it into tutors’ profile.
 
 ***
 
@@ -267,6 +267,8 @@ For now, we only provide the payment system by account transfer. However, we mig
 #### 3. Sending notification
 In present iteration, tutee and tutor should check their matches through profile page. By adding notification system, they can be announced that they have got their responses without checking profile manually.
 
+#### 4. Detecting fake certificate
+In present iteration, computer vision API is used only to read and save the text on the document to the profile. However, as API provides the coordinate of each text, differentiating real certificate from fake one can be possible to implement
 
 ### 6. interface sketch
 [[images/01edit.png]]
