@@ -166,16 +166,15 @@ Tutee
 The tutee has signed in.
 
 #### Trigger:
-Tutee clicks “Find tutor”.
+Tutee clicks on the “Find tutor” button.
 
 #### Scenario:
-1. The tutee filled in various conditions to find tutor such as subject, academical background, gender, etc.
+1. The tutee fills in various conditions to find tutor such as subject, academical background, gender, etc.
 2. Tutors come up with recommendation order.
 3. Tutee can change conditions or list tutors with different ordering such as price.
 
 #### Exception:
-When the tutee cannot find any proper tutor.
-Then the page should show sorry message and advice to change conditions.
+When the tutee cannot find any proper tutor. Then the page should show sorry message and advice to change conditions.
 
 #### Acceptance Test:
 Given the tutee has filled out all conditions to find tutors.<br/>
@@ -199,12 +198,11 @@ User clicks the tutor on the list.
 3. Tutee can send message to the tutor by clicking “send message” button 
 
 #### Exception:
-When tutor has no contact info.
-Then the tutor should not be listed.
+When tutor has no contact info. Then the tutor should not be listed.
 
 #### Acceptance Test:
 Given the tutee click one of the tutor on the list.<br/>
-Pop up should come out and tutee can see detailed profile and reviews.<br/>
+Pop-up should come out and tutee can see detailed profile and reviews.<br/>
 Then the tutee click “send message” and tutee can send message to tutor.
 
 > Feature: Accept or decline tutee
@@ -245,12 +243,11 @@ Tutee has at least one registered class.
 User clicks the “lesson lists” on the profile page.
 
 #### Scenario:
-1. Tutee can see how much he or she should pay and  where he or she should send money.
+1. Tutee can see how much he or she should pay and where he or she should send money.
 2. Tutee can see the period of the classes.
 
 #### Exception:
-When the tutee has no class.
-Then “lesson list” button should be disabled.
+When the tutee has no class. Then “lesson list” button should be disabled.
 
 #### Acceptance Test:
 Given the tutee clicked “lesson lists” on the profile page.<br/>
@@ -261,11 +258,14 @@ If the class is not paid, then the user should see the fee and where he or she s
 Team members has discussed the future plan for features, and agreed with idea that features below are worth considering implementation
 
 For further sprints, these are the additional features to add and expand user stories:
-#### 1. kakaotalk message system.
+#### 1. Kakaotalk message system.
 Not only using message system which our page provides, we can add kakaotalk message system.
 
-#### 2. additional payment system.
+#### 2. Additional payment system.
 For now we only provide the payment system by acount transfer. However we might implement more payment system(card payment, kakaopay, naverpay).
+
+#### 3. Sending notification
+In present iteration, tutee and tutor should check their matches through profile page. By adding notification system, they can be announced that they have got their responses without checking profile manually.
 
 
 ### 6. interface sketch
