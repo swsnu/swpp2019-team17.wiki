@@ -8,7 +8,7 @@ Tutoring Machine, Automate Your Matching for Tutoring
 
 Tutoring Machine<br />
 Requirements and Specification Document<br />
-09/28/2019, version 1.0.33
+09/28/2019, version 1.0.35
 
 ***
 
@@ -36,72 +36,76 @@ Second, for system operators, current system forces them to do manual work, dist
 
 > Feature: Sign up as a tutee
 
-Actors: Tutee or parents of tutee <br/>
+Actors: Tutee<br/>
 Precondition: No Precondition <br/>
-Trigger: User(the tutee or parents) clicks "sign up" button
+Trigger: User(the tutee or parents) clicks "Sign up" button on main page
 
 #### Scenario:
  1. The page shows the buttons to choose whether the user wants to register as tutee or tutor
- 2. Sign up page displays the form to fill where tutee's personal informations(name,age, phonenumber,schedule), and ID goes in.
- 3. User fills the form and marks some schedules on timetable
+ 2. Sign up page displays the form to fill out where tutee's personal informations(name, age, phone number, schedule) and ID goes in
+ 3. User fills out the form and marks some schedules on timetable
 
 #### Exceptions:
- 1. User does not input proper information(ID duplication, text on age ... etc)
+ 1. User does not input proper information(Duplicated ID, non-integer value on age ... etc)
 
 #### Acceptance Test:
 Given The user has filled out all the form.<br/>
-When the user clicks "sign up" button,<br/>
-then the user should see "completed"
+When the user clicks "Sign up" button,<br/>
+then the user should see "Completed" message.
 
 > Feature: Sign up as a tutor
 
 Actors: Tutor<br/>
 Precondition: No Precondition <br/>
-Trigger: User(the tutor) clicks "sign up" button <br/>
+Trigger: User(the tutor) clicks "Sign up" button on main page
 
 #### Scenario:
  1. The page shows the buttons to choose whether the user wants to register as tutee or tutor
- 2. Sign up page displays the form to fill where tutee's personal informations(name,age, level of        education,schedule), and ID goes in.
- 3. User fills the blanks, upload the certificate and mark some schedules on timetable
- 4. After the test of certificate, User clicks "sign up" button
+ 2. Sign up page displays the form to fill out where tutor's personal informations(name, age, level of education, schedule) and ID goes in
+ 3. The user fills the blanks, uploads the certificate and marks some schedules on timetable
+ 4. After the test of certificate, the user clicks "Sign up" button
 
 #### Exceptions:
  1. User does not input proper information(ID duplication, text on age ... etc)
  2. User uploads wrong certificate file
 
-Acceptance Test:
-The user filled out all the list and certificate.
-When the user clicks "sign up" button, then the user should see "completed"
+#### Acceptance Test:
+Given The user has filled out all the form and certificate.<br/>
+When the user clicks "Sign up" button,<br/>
+then the user should see "Completed" message.
+
 
 > Feature: Sign in
 
-Actors: Tutee or parents of tutee or tutor.<br/>
-Precondition: User has signed up.<br/>
-Trigger: User(the tutee or the tutor) clicks "sign in" button
+Actors: Tutee or tutor<br/>
+Precondition: The user has signed up<br/>
+Trigger: User(the tutee or the tutor) clicks "Sign in" button
 
 #### Scenario:
- 1. log-in page displays blanks for ID and password.
- 2. User enters ID and password and clicks "sign in" button
+ 1. log-in page displays input elements for ID and password
+ 2. User enters ID and password and clicks "Sign in" button
 
 #### Exceptions:
  1. User enters wrong password
  2. User enters wrong ID
 
 #### Acceptance Test:
-The user entered the ID and password.
-When the user clicks "sign in" button, then the user should see tutor's page or customer's page.
+Given the user entered the ID and password.<br/>
+When the user clicks "Sign in" button, <br/>
+then the user should see tutor's page or customer's page.
+
 > Feature: Upload Schedule
 
 #### Actors:
 Tutee or Tutor<br/>
 #### Precondition:
-Tutee or tutor is signed up<br/>
+Tutee or tutor has signed up<br/>
 #### Trigger: 
 User clicks the ‘Upload Schedule’ button. <br/>
 #### Scenario:
-1. The page shows a set of blank squares which consist of time table, and a map from external API next it.
-2. Each cell can be checked by dragging, which can be displayed in distinct color. 
-3. After the user finishes dragging, the map requires the user to provide the geolocational information for the cell.
+1. The page shows a set of blank squares which consist of time table, and a map from external API next it
+2. Each cell can be checked by dragging, which can be displayed in distinct color
+3. After the user finishes dragging, the map requires the user to provide the geolocational information for the cell
 
 #### Exceptions:
 The user checks the cells but does not put the geolocation ignoring the map, which results in null value.
@@ -116,7 +120,7 @@ Then, a pop-up that tells the schedule is saved should show up, and the schedule
 #### Actors:
 Tutee or tutor
 #### Precondition:
-Tutee or tutor is signed up and classified as one of the parties(tutoee & tutor).
+Tutee or tutor has signed up and classified as one of the parties(tutoee & tutor).
 #### Trigger:
 User clicks the 'Update Profile' on their profile.
 #### Scenario:
@@ -125,16 +129,11 @@ User clicks the 'Update Profile' on their profile.
 3. Tutee has menu for 'Request tutor'.
 4. Tutor has menus for 'Tutor list'
 #### Exception:
-The user empties the essential items and submits.
+The user empties the essential inputs and submits.
 #### Acceptance Test:
-Given the user has filled out all their profiles to update its profile.<br/>
+Given the user has filled out all their forms to update its profile.<br/>
 The user hits the 'Submit' button.<br/>
-Then the user should see "Profile is updated" pop-up, and be redirected to main page.
-#### Exceptions:
-The user checks the cells but does not put the geolocation ignoring the map, which results in null value.
-
-#### Acceptance Test:
-Given the user has already filled out schedule as the scenario indicates, the user clicks the "Upload Schedule" button. Then, a pop-up that tells the schedule is saved shows up, and the schedule chart is fixed. 
+Then the user should see 'Profile is updated' pop-up, and be redirected to main page.
 
 //
 Feature: Find tutors with various conditions
