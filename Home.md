@@ -101,8 +101,7 @@ User(the tutee or the tutor) clicks on the "Sign in" button
  2. The user enters ID and password and clicks "Sign in" button
 
 #### Exceptions:
- 1. The user enters wrong password
- 2. The user enters wrong ID
+The user enters wrong ID or password. Then, pop-up for indicating invalid values has been put.
 
 #### Acceptance Test:
 Given the user entered the ID and password.<br/>
@@ -126,7 +125,7 @@ User clicks on the ‘Upload Schedule’ button. <br/>
 3. After the user finishes dragging, the map requires the user to provide the geolocational information for the cell
 
 #### Exceptions:
-The user checks the cells but does not put the geolocation ignoring the map, which results in null value.
+The user checks the cells but does not put the geolocation ignoring the map, which results in null value. Then, the "Finish" button would be disabled, and the map would be highlighted.
 
 #### Acceptance Test:
 Given the user has filled out schedule as the scenario indicates.<br/>
@@ -151,7 +150,7 @@ User clicks on the 'Update Profile' on their profile.
  4. Tutor has menus for 'Tutor list'
 
 #### Exceptions:
-The user empties the essential inputs and submits.
+The user empties the essential inputs and submits. Then, the pop-up notifies the user that the essential forms are empty.
 
 #### Acceptance Test:
 Given the user has filled out all their forms to update its profile.<br/>
@@ -259,12 +258,14 @@ Tutee should see tuition fee and period of each lesson and whether it is paid or
 If the class is not paid, then the user should see the fee and where he or she should send money.
 
 ### 5. Iteration Plan
-For our further sprints, we can provide additional features.
+Team members has discussed the future plan for features, and agreed with idea that features below are worth considering implementation
+
+For further sprints, these are the additional features to add and expand user stories:
 #### 1. kakaotalk message system.
 Not only using message system which our page provides, we can add kakaotalk message system.
 
 #### 2. additional payment system.
-For now we only provide the payment system by acount transfer, we can implements more payment system(card payment, kakaopay, naverpay).
+For now we only provide the payment system by acount transfer. However we might implement more payment system(card payment, kakaopay, naverpay).
 
 
 ### 6. interface sketch
