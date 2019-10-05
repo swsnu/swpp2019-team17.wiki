@@ -88,10 +88,10 @@ then the user should see "Completed" message.
 > Feature: Sign in
 
 #### Actors:
-Tutee or tutor<br/>
+Tutee or tutor
 
 #### Precondition:
-The user has signed up<br/>
+The user has signed up
 
 #### Trigger:
 User(the tutee or the tutor) clicks on the "Sign in" button
@@ -111,13 +111,13 @@ then the user should see tutor's page or customer's page.
 > Feature: Upload Schedule
 
 #### Actors:
-Tutee or Tutor<br/>
+Tutee or Tutor
 
 #### Precondition:
-The tutee or tutor has signed up<br/>
+The tutee or tutor has signed up
 
 #### Trigger: 
-User clicks on the ‘Upload Schedule’ button. <br/>
+User clicks on the ‘Upload Schedule’ button.
 
 #### Scenario:
 1. The page shows a set of blank squares which consist of time table, and a map from external API next it
