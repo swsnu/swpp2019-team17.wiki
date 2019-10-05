@@ -8,7 +8,7 @@ Tutoring Machine, Automate Your Matching for Tutoring
 
 Tutoring Machine<br />
 Requirements and Specification Document<br />
-09/28/2019, version 1.0.35
+09/28/2019, version 1.0.36
 
 ***
 
@@ -175,7 +175,8 @@ Tutee clicks “Find tutor”.
 3. Tutee can change conditions or list tutors with different ordering such as price.
 
 #### Exception:
-The tutee cannot find any proper tutor.
+When the tutee cannot find any proper tutor.
+Then the page should show sorry message and advice to change conditions.
 
 #### Acceptance Test:
 Given the tutee has filled out all conditions to find tutors.<br/>
@@ -199,12 +200,39 @@ User clicks the tutor on the list.
 3. Tutee can send message to the tutor by clicking “send message” button 
 
 #### Exception:
-The tutor has no contact information.
+When tutor has no contact info.
+Then the tutor should not be listed.
 
 #### Acceptance Test:
 Given the tutee click one of the tutor on the list.<br/>
 Pop up should come out and tutee can see detailed profile and reviews.<br/>
 Then the tutee click “send message” and tutee can send message to tutor.
+
+> Feature: Accept or decline tutee
+
+#### Actors:
+Tutor
+
+#### Precondition:
+The tutor has signed in.
+
+#### Trigger:
+Tutor click “request list” in profile page.
+
+#### Scenario:
+1. The tutor can check requests that tutee sent.
+2. Tutor can see detail about tutee.
+3. Tutor can accept or decline tutee.
+4. Tutor can send back message to tutee.
+
+#### Exception:
+When the tutor has no request
+Then “request list” should be disabled.
+
+#### Acceptance Test:
+Given the tutor has received request.<br/>
+The tutor can see detail about tutee.<br/>
+Then the can accept or decline the request.
 
 > Feature: Pay tuition fee
 
@@ -222,7 +250,8 @@ User clicks the “lesson lists” on the profile page.
 2. Tutee can see the period of the classes.
 
 #### Exception:
-The tutee has no class.
+When the tutee has no class.
+Then “lesson list” button should be disabled.
 
 #### Acceptance Test:
 Given the tutee clicked “lesson lists” on the profile page.<br/>
