@@ -51,7 +51,7 @@ User(the tutee or parents) clicks on the "Sign up" button on main page
  3. The user fills out the form and marks some schedules on timetable
 
 #### Exceptions:
- 1. When the user does not input proper information(Duplicated ID, non-integer value on age ... etc) and clicks "sign up" button, then "should rewrite ~~(informations)" and displays "sign up" page again.
+ 1. When the user does not input proper information(Duplicated ID, non-integer value on age ... etc) and clicks "sign up" button, then "should rewrite (informations)" and displays "sign up" page again.
 
 #### Acceptance Test:
 Given the user has filled out all the form.<br/>
