@@ -42,7 +42,7 @@ Trigger: User(the tutee or parents) clicks "sign up" button
 
 #### Scenario:
  1. The page shows the buttons to choose whether the user wants to register as tutee or tutor
- 2. Sign up page displays the form to fill where tutee's personal informations(name,age, level of        education,schedule), and ID goes in.
+ 2. Sign up page displays the form to fill where tutee's personal informations(name,age, phonenumber,schedule), and ID goes in.
  3. User fills the form and marks some schedules on timetable
 
 #### Exceptions:
