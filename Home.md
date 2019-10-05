@@ -119,17 +119,22 @@ Then, a pop-up that tells the schedule is saved should show up, and the schedule
 
 #### Actors:
 Tutee or tutor
+
 #### Precondition:
 Tutee or tutor has signed up and classified as one of the parties(tutoee & tutor).
+
 #### Trigger:
 User clicks the 'Update Profile' on their profile.
+
 #### Scenario:
 1. The page varies as the database provides the variable to distinguish between tutee and tutor.
 2. Both tutee and tutor have 'Delete account', 'Timetable' menus.
 3. Tutee has menu for 'Request tutor'.
 4. Tutor has menus for 'Tutor list'
+
 #### Exception:
 The user empties the essential inputs and submits.
+
 #### Acceptance Test:
 Given the user has filled out all their forms to update its profile.<br/>
 The user hits the 'Submit' button.<br/>
