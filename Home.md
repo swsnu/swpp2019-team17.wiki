@@ -214,7 +214,7 @@ Tutor
 The tutor has signed in.
 
 #### Trigger:
-Tutor click “request list” in profile page.
+Tutor clicks “request list” in profile page.
 
 #### Scenario:
 1. The tutor can check requests that tutee sent.
