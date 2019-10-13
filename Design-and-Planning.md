@@ -25,6 +25,14 @@ Break down each user story described in your requirements document into programm
 
 Try to identify the major risks for the project in general and the plan in particular. Explain what the risks are and discuss how you plan to mitigate them.
 
+
+| Page | Feature | Difficulties | Time(Days) | Sprints | Assignee | Challenge |
+|------|---------|--------------|------------|---------|----------|-----------|
+| Log-in | Displays ID,password tab and also sign in&up buttons | 1 | 1 | 2,3 | | |
+| Sign in for tutor | Make new account | 1 | 1 | 2,3 | | |
+| Sign in for tutee | Make new account | 1 | 1 | 2,3 | | |
+| Sign up | Sign up with account | 1 | 1 | 2,3 | | |
+
 **Testing Plan**<br />
 In this section goes a brief description of how you plan to test the system. Thought should be given to how mostly automatic testing can be carried out, so as to maximize the limited number of human hours you will have for testing your system. The effort you put early on on automated testing will pay off when you have to ensure that you are not breaking existing functionality in future sprints.
 Consider the following kinds of testing:
