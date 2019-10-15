@@ -3,7 +3,7 @@
 Tutoring Machine
 Design and Planning Document <br />
 10/13/19, <br />
-Version 0.0.1<br />
+Version 0.0.2<br />
 
 
 **System Architecture**<br />
@@ -29,16 +29,20 @@ Try to identify the major risks for the project in general and the plan in parti
 | Page | Feature | Difficulties | Time(Days) | Sprints | Assignee | Challenge |
 |------|---------|--------------|------------|---------|----------|-----------|
 | Log-in | Displays ID,password tab and also sign in&up buttons | 1 | 1 | 2,3 | | |
-| Sign in for tutor | Make new account(need to check uploaded certificate file) | 3 | 1 | 2,3 | | |
-| Sign in for tutee | Make new account | 1 | 1 | 2,3 | | |
-| Sign up | Sign up with account | 1 | 1 | 2,3 | | |
-| Tutor main page | | | | | | |
-| Tutee main page | | | | | | |
-| Edit Schedule | | | | | | |
-| Edit personal informations | | | | | | |
-| Lesson matching | | | | | | |
-| Lesson accept&reject | | | | | | |
-| Payment | | | | | | |
+| Sign up for tutor | Make new account(need to check uploaded certificate file) | 3 | 1 | 2,3 | | OCR |
+| Sign up for tutee | Make new account | 1 | 1 | 2,3 | | |
+| Main page(for tutor) | Main page for tutor shows list of buttons about personal informations, lessons and schedule | 1 | 3 | 2,3 | | |
+| Main page(for tutee | Main page for tutee shows list of buttons about personal informations and lessons | 1 | 3 | 2,3 | | |
+| Main page(both) | Display withdrawal&log-out buttons | 1 | 3 | 2,3 | | |
+| Edit personal informations(both) | Can edit password, id, phonenumber, account number,, etc | 1 | 3 | 2,3 | | |
+| Edit Schedule(for tutor) | Tutor can edit schedule(also location) | 2 | 5 | 3,4 | | |
+| Lesson request list(for tutor) | Page shows the lesson lists from tutee(customers). Tutor can click accept/reject buttons | 1 | 4 | 3 | | |
+| Lesson matching(for tutee) | User can adjust options for lesson matching and choose priorities of them | 2 | 4 | 3 | | |
+| Lesson matching result(for tutee) | Shows result of Lesson matching. By clicking the lesson, user requests the lesson | | 1 | 4 | 3 | |
+| Register tutee(for tutee) | User can register another tutee to use lesson matching. | | | | | |
+| Lesson request list(for tutor) | | | | | | |
+| Lesson request list(for tutor) | | | | | | |
+| Payment(for tutee) | Shows detailed information about payment | 1 | 3 | 4 | | additional payment system |
 
 
 **Testing Plan**<br />
