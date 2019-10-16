@@ -7,6 +7,9 @@ Version 0.0.2<br />
 
 
 **System Architecture**<br />
+#### E-R diagram
+[[images/design/erdiagram.png]]
+[[images/design/erschema.png]]
 #### Views
 [[images/design/view_sketch.png]]
  1. Sign in page
@@ -34,6 +37,8 @@ Version 0.0.2<br />
  12. Tutoring matching result page
 
 **Design Details**<br />
+[[images/design/component.png]]
+
 In this section go those important facets that are not at the level of “architecture,” such as descriptions of critical algorithms, protocols, and key invariants. Also, wherever possible items should be linked back to your specification. Ideally, you can match up everything in the specification with where it is implemented in the design.
 
 We expect that once this document is completed you will split into subteams to implement the various major components. To be ready for such a split, you need to have a precise idea of how the components are interacting, and how you are going to start implementing them. A complete class-level design might not be always possible so early, but you need to specify at least the API among the major components. Use UML when appropriate.
