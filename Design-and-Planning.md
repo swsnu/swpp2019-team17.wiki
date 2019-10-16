@@ -44,6 +44,24 @@ We expect to see a more refined design for the features to be included in the cu
 
 If you have considered alternative designs, please describe briefly your reasons for choosing the final design.
 
+**Backend details**<br />
+
+In the backend, we use models from our MVC section.
+Followings are restful APIs.<br />
+
+| Model | API | GET | POST | PUT | DELETE |
+|-------|-----|-----|------|-----|--------|
+| User | /sign_in | x | log-in | x | x |
+| | /sign_up/tutor | x | Create new user as tutor | x | x |
+| | /sign_up/tutee | x | Create new user as tutee | x | x |
+| | /sign_out | log-out | x | x | x |
+| Lesson | /lesson/:tutor_id/ | get requested lessons from tutor_id | x | x | x |
+| | /lesson/:tutee_id | get result from requested lesson from tutee_id | x | x | x |
+| Schedule | /schedule/:tutor_id | get schedule from tutor_id | x | edit | x |
+| Tutor | /tutor | x | x | x | x |
+| | /tutor/matching | | | | |
+| Tutee | /tutee | Create new tutee | x | x | x |
+
 **Implementation Plan**<br />
 
 By implementation plan below, we divide our works to each person and sprint. All the user stories we wrote are considered to each feature and page. Our basic and key features are lesson matching and schedule uploading. Therefore we are going to implement these features in sprint2,3 and the other features will be implemented in sprint4,5. Order of features are determined by importance to user. 
@@ -80,10 +98,14 @@ We chose python unittest and Jest,Enzyme for frontend.
 we expect the coverage over 80% in all the case.
 
 - Jasmine&Jest&Enzyme/Python unit test<br />
+
+
 **Functional testing**<br />
 Every APIs should be tested. In sprints 3 and 4, we will cover test on RestfulAPIs. Especially on matching API, we should use a lot of mocked data to cover test.
 
 - Jasmine&Jest&Enzyme/Python unit test<br />
+
+
 **Acceptance & integration testing**<br />
 
 
