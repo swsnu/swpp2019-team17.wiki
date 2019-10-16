@@ -7,7 +7,30 @@ Version 0.0.2<br />
 
 
 **System Architecture**<br />
-Here you should describe the **high-level architecture** of your system: the major pieces and how they fit together. Use graphical notations as much as possible in preference to English sentences. For example, you could describe the architecture using UML, if your system lends itself to these descriptions. Try to use standard architectural elements (e.g., pipe-and-filter, client-server, event-based, model-view-controller). Make sure to describe the major interfaces between components, which you will describe in more detail in the "Design details" section below.
+#### Views
+ 1. Sign in page
+
+ 2. Sign up page
+
+ 3. Tutor main page
+
+ 4. Tutor profile edit page
+
+ 5. Tutees' request page
+
+ 6. Request detail page
+
+ 7. Tutee main page
+
+ 8. Tutee profile edit page
+
+ 9. Register as tutee page
+
+ 10. Requested tutoring status page
+
+ 11. Tutoring matching page
+
+ 12. Tutoring matching result page
 
 **Design Details**<br />
 In this section go those important facets that are not at the level of “architecture,” such as descriptions of critical algorithms, protocols, and key invariants. Also, wherever possible items should be linked back to your specification. Ideally, you can match up everything in the specification with where it is implemented in the design.
