@@ -79,11 +79,11 @@ In order to have efficient unit testings, we should prepare mocks and stubs for 
 We chose python unittest and Jest,Enzyme for frontend.
 we expect the coverage over 80% in all the case.
 
-- Jasmine&Jest&Enzyme/Python unit test
+- Jasmine&Jest&Enzyme/Python unit test<br />
 **Functional testing**<br />
 Every APIs should be tested. In sprints 3 and 4, we will cover test on RestfulAPIs. Especially on matching API, we should use a lot of mocked data to cover test.
 
-- Jasmine&Jest&Enzyme/Python unit test
+- Jasmine&Jest&Enzyme/Python unit test<br />
 **Acceptance & integration testing**<br />
 
 
