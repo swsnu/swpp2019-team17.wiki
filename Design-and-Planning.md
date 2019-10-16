@@ -8,6 +8,7 @@ Version 0.0.2<br />
 
 **System Architecture**<br />
 #### Views
+[[images/design/view_sketch.png]]
  1. Sign in page
 
  2. Sign up page

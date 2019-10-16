@@ -271,5 +271,5 @@ In present iteration, tutee and tutor should check their matches through profile
 In present iteration, computer vision API is used only to read and save the text on the document to the profile. However, as API provides the coordinate of each text, differentiating real certificate from fake one can be possible to implement
 
 ### 6. interface sketch
-[[images/01edit.png]]
-[[images/02edit.png]]
+[[images/requirement/01edit.png]]
+[[images/requirement/02edit.png]]
