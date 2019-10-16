@@ -71,15 +71,21 @@ Each page and feature should have testing activities after its implementation sp
 
 
 **Testing Plan**<br />
-In this section goes a brief description of how you plan to test the system. Thought should be given to how mostly automatic testing can be carried out, so as to maximize the limited number of human hours you will have for testing your system. The effort you put early on on automated testing will pay off when you have to ensure that you are not breaking existing functionality in future sprints.
-Consider the following kinds of testing:
 
-- **Unit testing**: explain for what modules you plan to write unit tests, and what framework you plan to use.<br />
-- **Functional testing**: What APIs you plan to test? How will you test them? What tools you will use? Will you write mocks?<br />
-- **Acceptance & integration testing**: how do you plan to test the user interface and scenarios?<br />
+**Unit testing**<br />
+As we should test every components and modules, we will test each modules in every sprints. 
+Also, as we divide our code to frontend and backend, we will test them respectively.
+In order to have efficient unit testings, we should prepare mocks and stubs for every tests. 
+We chose python unittest and Jest,Enzyme for frontend.
+we expect the coverage over 80% in all the case.
 
-**Registering Issues**<br />
-You have to register Github issues regarding tasks for design, implementation, and testing and mark them with milestones.
+- Jasmine&Jest&Enzyme/Python unit test
+**Functional testing**<br />
+Every APIs should be tested. In sprints 3 and 4, we will cover test on RestfulAPIs. Especially on matching API, we should use a lot of mocked data to cover test.
+
+- Jasmine&Jest&Enzyme/Python unit test
+**Acceptance & integration testing**<br />
+
 
 **Design and planning document grading guidelines**<br />
 These are the grading guidelines that staff will use to evaluate your document.
