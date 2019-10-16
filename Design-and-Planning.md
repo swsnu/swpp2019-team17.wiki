@@ -45,28 +45,29 @@ We expect to see a more refined design for the features to be included in the cu
 If you have considered alternative designs, please describe briefly your reasons for choosing the final design.
 
 **Implementation Plan**<br />
-Break down each user story described in your requirements document into programming tasks. Determine the difficulty of each task, and try to estimate the number of developer-days that the tasks should take. Try to also determine dependencies among tasks. Then, you should list all of the tasks to be done in the current sprint, a preliminary assignment of tasks to people in the group, estimates of the time for each task, dependencies between tasks, and a preliminary division into sprints (e.g., which features are implemented in the first sprint, second sprint, and so on). The plan should be designed to get some prototype system running as quickly as possible and then growing towards to the full project over a sequence of sprints. Please pay extra attention to the dependency relationships between tasks; you will almost certainly run into the situation where one bit isn't done but everything else is waiting for it. In that case, you want to know exactly where resources need to go, and how urgent each bit is (hint: NOT proportional to its size or importance in the whole system).
 
-Try to identify the major risks for the project in general and the plan in particular. Explain what the risks are and discuss how you plan to mitigate them.
+By implementation plan below, we divide our works to each person and sprint. All the user stories we wrote are considered to each feature and page. Our basic and key features are lesson matching and schedule uploading. Therefore we are going to implement these features in sprint2,3 and the other features will be implemented in sprint4,5. Order of features are determined by importance to user. 
 
+We discussed difficulties on features and mark level of difficulties on each feature by using 1~5 numbers. Each team member should be in charge of the work assigned to the member. 
+
+Each page and feature should have testing activities after its implementation sprint.
 
 | Page | Feature | Difficulties | Time(Days) | Sprints | Assignee | Challenge |
 |------|---------|--------------|------------|---------|----------|-----------|
-| Log-in | Displays ID,password tab and also sign in&up buttons | 1 | 1 | 2,3 | | |
-| Sign up for tutor | Make new account(need to check uploaded certificate file) | 3 | 1 | 2,3 | | OCR |
-| Sign up for tutee | Make new account | 1 | 1 | 2,3 | | |
-| Main page(for tutor) | Main page for tutor shows list of buttons about personal informations, lessons and schedule | 1 | 3 | 2,3 | | |
-| Main page(for tutee | Main page for tutee shows list of buttons about personal informations and lessons | 1 | 3 | 2,3 | | |
-| Main page(both) | Display withdrawal&log-out buttons | 1 | 3 | 2,3 | | |
-| Edit personal informations(both) | Can edit password, id, phonenumber, account number,, etc | 1 | 3 | 2,3 | | |
-| Edit Schedule(for tutor) | Tutor can edit schedule(also location) | 2 | 5 | 3,4 | | |
-| Lesson request list(for tutor) | Page shows the lesson lists from tutee(customers). Tutor can click accept/reject buttons | 1 | 4 | 3 | | |
-| Lesson matching(for tutee) | User can adjust options for lesson matching and choose priorities of them | 2 | 4 | 3 | | |
-| Lesson matching result(for tutee) | Shows result of Lesson matching. By clicking the lesson, user requests the lesson | | 1 | 4 | 3 | |
-| Register tutee(for tutee) | User can register another tutee to use lesson matching. | | | | | |
-| Lesson request list(for tutor) | | | | | | |
-| Lesson request list(for tutor) | | | | | | |
-| Payment(for tutee) | Shows detailed information about payment | 1 | 3 | 4 | | additional payment system |
+| Sign in | Displays ID,password tab and also sign in&up buttons | 1 | 1 | 4 | 박현호 | |
+| Sign up for tutor | Make new account(need to check uploaded certificate file) | 3 | 1 | 4 | 이준희 | OCR,Google Map api |
+| Sign up for tutee | Make new account | 1 | 1 | 4 | 손광은 | |
+| Main page(for tutor) | Shows links to profile edit page and requested tutoring status page | 1 | 3 | 2,3 | 손광은,박현호,이준희 | |
+| Main page(for tutee) | Shows links to registering tutee page, profile edit page and tutoring matching page | 1 | 3 | 2,3 | 손광은,박현호 | |
+| Profile edit(for tutor) | Can edit password, id, phonenumber, account number and schedule(also locations of time) | 1 | 3 | 2,3 | 박현호,이준희 | Google Map api |
+| Profile edit(for tutee) | Can edit password, id, phonenumber,, etc | 1 | 3 | 2,3 | 손광은 | |
+| Tutees' request | Page shows the lesson lists from tutee(customers) with details buttons | 1 | 4 | 4 | 박현호 | |
+| Request detail | See details of lessons from tutee and choose accept/reject | 1 | 4 | 4 | 이준희 | |
+| Tutoring matching | Adjust options for lesson matching and choose priorities of them | 2 | 4 | 2,3 | 손광은,이준희 | Algorithm to consider priorities of options |
+| Tutoring matching result | Shows result of Lesson matching. By clicking the lesson, user requests the lesson | 1 | 4 | 4 | 이준희 | |
+| Register as tutee | User can register another tutee to use lesson matching | 1 | 3 | 5 | 박현호 | |
+| Requested tutoring status | User(tutee) can check whether requested lessons are accepted or rejected. Also can go to Payment page | 2 | 3 | 5 | 손광은 | |
+| Payment(for tutee) | Detailed information about payment | 1 | 3 | 5 | 이준희,손광은,박현호 | Additional payment system |
 
 
 **Testing Plan**<br />
