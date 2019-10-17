@@ -41,7 +41,10 @@ can see brief tutoring request and can go to detail page
 detailed informations shown and can accept or decline  
 
 6. Tutoring list page  
-can see current tutoring and detail and tutee can write review  
+can see current tutorings. can go to detail page    
+
+10. Tutoring detail page  
+detailed information shown. tutee can write, edit, delete review here.  
 
 11. Tutoring matching page  
 this works as tutee main page. After sign up or sign in as tutee, he or she come to this page directly, and see tutor recommedation. Tutee can change matching conditions such as subject, gender in this page.  
