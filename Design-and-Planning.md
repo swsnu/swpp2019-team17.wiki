@@ -35,13 +35,16 @@ This works as tutor's main page. After sign up or sign in as tutor, he or she re
 edit profile  
 
 5. Tutoring request list page  
-can see tutoring request and can accept or decline(tutor) or check it is accepted or declined(tutee)  
+can see brief tutoring request and can go to detail page  
+
+8. Tutoring request detail page  
+detailed informations shown and can accept or decline  
 
 6. Tutoring list page  
-can see current tutoring and detail and can write review(tutee)  
+can see current tutoring and detail and tutee can write review  
 
 11. Tutoring matching page  
-this works as tutee main page. After sign up or sign in as tutee, he or she come to this page directly, and see tutor recommedation  
+this works as tutee main page. After sign up or sign in as tutee, he or she come to this page directly, and see tutor recommedation. Tutee can change matching conditions such as subject, gender in this page.  
 
 ### Frontend Design
 #### Controller
