@@ -16,29 +16,32 @@ Version 0.0.3<br />
 #### Views
 [[images/design/view_sketch.png]]
 
- 1. Sign in page
+1. Sign in page  
+every user see this page first  
 
- 2. Sign up page
+2. Sign up page  
+you can choose to sign up as tutor or tutee, then redirect to each page  
 
- 3. Tutor main page
+3. Sign up as tutee page
+input informations  
 
- 4. Tutor profile edit page
+4. Sign up as tutor page  
+input informations  
 
- 5. Tutees' request page
+5. Profile page  
+This works as tutor's main page. After sign up or sign in as tutor, he or she redirect to this page.  
 
- 6. Request detail page
+6. Profile edit page  
+edit profile  
 
- 7. Tutee main page
+5. Tutoring request list page  
+can see tutoring request and can accept or decline(tutor) or check it is accepted or declined(tutee)  
 
- 8. Tutee profile edit page
+6. Tutoring list page  
+can see current tutoring and detail and can write review(tutee)  
 
- 9. Register as tutee page
-
- 10. Requested tutoring status page
-
- 11. Tutoring matching page
-
- 12. Tutoring matching result page
+11. Tutoring matching page  
+this works as tutee main page. After sign up or sign in as tutee, he or she come to this page directly, and see tutor recommedation  
 
 ### Frontend Design
 #### Controller
@@ -50,19 +53,24 @@ Version 0.0.3<br />
 1. isLoggedIn  
 Check the user is logged in by calling backend api, and redirect to main page if user is not signed
 in.  
+
 2. main  
 
 3. sign_up  
 
 4. profile  
 
-5. request_list  
-
 6. edit_profile  
 
-7. tutor_list  
+5. request_list  
 
-8. tutoring_list  
+8. tutoring_list
+onClickTutoring: Tutoring details such as tutor, start date, end date, tuition, schedule are shown. Tutee can write, edit or delete review here. 
+onClickWriteReview:  
+onClickEditReview:  
+onClickDeleteReview:  
+
+7. tutor_recommedation_list  
 
 
 #### Frontend Relations
