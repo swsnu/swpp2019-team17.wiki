@@ -1,17 +1,21 @@
+# Tutoring Machine
 ## Design and Planning Document
+10/17/2019<br />
+Version 0.0.3<br />
+### Member
+박현호, 손광은, 이준희
+### System Architecture
+#### MVC
 
-Tutoring Machine
-Design and Planning Document <br />
-10/13/19, <br />
-Version 0.0.2<br />
-
-
-**System Architecture**<br />
 #### E-R diagram
 [[images/design/erdiagram.png]]
+
+#### E-R schema diagram
 [[images/design/erschema.png]]
+
 #### Views
 [[images/design/view_sketch.png]]
+
  1. Sign in page
 
  2. Sign up page
@@ -36,25 +40,17 @@ Version 0.0.2<br />
 
  12. Tutoring matching result page
 
-**Design Details**<br />
+### Frontend Design
+#### Controller
+
+#### Frontend component
 [[images/design/component.png]]
 
-In this section go those important facets that are not at the level of “architecture,” such as descriptions of critical algorithms, protocols, and key invariants. Also, wherever possible items should be linked back to your specification. Ideally, you can match up everything in the specification with where it is implemented in the design.
+#### frontend relations
 
-We expect that once this document is completed you will split into subteams to implement the various major components. To be ready for such a split, you need to have a precise idea of how the components are interacting, and how you are going to start implementing them. A complete class-level design might not be always possible so early, but you need to specify at least the API among the major components. Use UML when appropriate.
-
-If there are messages sent between clients and servers, you should identify **what messages and what data they contain, and in what format, and in what order they should be sent.**
-
-We expect to see a more refined design for the features to be included in the current sprint, and perhaps a more rough design for the features to be implemented in future sprints.  
-
-If you have considered alternative designs, please describe briefly your reasons for choosing the final design.
-
-**Backend details**<br />
-
-
+### Backend Design
 In the backend, we use models from our MVC section.
 Followings are restful APIs.<br />
-
 
 | Model | API | GET | POST | PUT | DELETE |
 |-------|-----|-----|------|-----|--------|
@@ -64,12 +60,11 @@ Followings are restful APIs.<br />
 | | /sign_out | log-out | x | x | x |
 | add | after | check | mvc | model | |
 
-**Implementation Plan**<br />
-
+### Implementation Plan
 By implementation plan below, we divide our works to each person and sprint. All the user stories we wrote are considered to each feature and page. Our basic and key features are lesson matching and schedule uploading. Therefore we are going to implement these features in sprint2,3 and the other features will be implemented in sprint4,5. Order of features are determined by importance to user. 
-
+ 
 We discussed difficulties on features and mark level of difficulties on each feature by using 1~5 numbers. Each team member should be in charge of the work assigned to the member. 
-
+ 
 Each page and feature should have testing activities after its implementation sprint.
 
 | Page | Feature | Difficulties | Time(Days) | Sprints | Assignee | Challenge |
@@ -90,9 +85,8 @@ Each page and feature should have testing activities after its implementation sp
 | Payment(for tutee) | Detailed information about payment | 1 | 3 | 5 | 이준희,손광은,박현호 | Additional payment system |
 
 
-**Testing Plan**<br />
-
-**Unit testing**<br />
+### Testing Plan
+#### Unit testing
 As we should test every components and modules, we will test each modules in every sprints. 
 Also, as we divide our code to frontend and backend, we will test them respectively.
 In order to have efficient unit testings, we should prepare mocks and stubs for every tests. 
@@ -101,18 +95,23 @@ we expect the coverage over 80% in all the case.
 
 - Jasmine&Jest&Enzyme/Python unit test<br />
 
-
-**Functional testing**<br />
+#### Functional testing
 Every APIs should be tested. In sprints 3 and 4, we will cover test on RestfulAPIs. Especially on matching API, we should use a lot of mocked data to cover test.
 
 - Jasmine&Jest&Enzyme/Python unit test<br />
 
+#### Acceptance & integration testing
 
-**Acceptance & integration testing**<br />
+## Design and planning document grading tips & guidelines(should be deleted before submit)
+In this section go those important facets that are not at the level of “architecture,” such as descriptions of critical algorithms, protocols, and key invariants. Also, wherever possible items should be linked back to your specification. Ideally, you can match up everything in the specification with where it is implemented in the design.
 
+We expect that once this document is completed you will split into subteams to implement the various major components. To be ready for such a split, you need to have a precise idea of how the components are interacting, and how you are going to start implementing them. A complete class-level design might not be always possible so early, but you need to specify at least the API among the major components. Use UML when appropriate.
 
-**Design and planning document grading guidelines**<br />
-These are the grading guidelines that staff will use to evaluate your document.
+If there are messages sent between clients and servers, you should identify **what messages and what data they contain, and in what format, and in what order they should be sent.**
+
+We expect to see a more refined design for the features to be included in the current sprint, and perhaps a more rough design for the features to be implemented in future sprints.  
+
+If you have considered alternative designs, please describe briefly your reasons for choosing the final design.
 
 | Max points  | Design |
 |-------------|--------|
