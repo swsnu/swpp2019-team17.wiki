@@ -1,39 +1,147 @@
+# Tutoring Machine
 ## Design and Planning Document
+10/17/2019<br />
+Version 0.2.0<br />
+### Member
+박현호, 손광은, 이준희
+### System Architecture
+#### MVC
+=======
+#### E-R diagram
+[[images/design/erdiagram.png]]
 
-Tutoring Machine
-Design and Planning Document <br />
-10/13/19, <br />
-Version 0.1.1<br />
+#### E-R schema diagram
+[[images/design/erschema.png]]
 
-
-**System Architecture**<br />
 #### Views
 [[images/design/view_sketch.png]]
- 1. Sign in page
 
- 2. Sign up page
+1. Sign in page  
+every user see this page first  
 
- 3. Tutor main page
+2. Sign up page  
+you can choose to sign up as tutor or tutee, then redirect to each page  
 
- 4. Tutor profile edit page
+3. Sign up as tutee page
+input informations  
 
- 5. Tutees' request page
+4. Sign up as tutor page  
+input informations  
 
- 6. Request detail page
+5. Profile page  
+This works as tutor's main page. After sign up or sign in as tutor, he or she redirect to this page.  
 
- 7. Tutee main page
+6. Profile edit page  
+edit profile  
 
- 8. Tutee profile edit page
+5. Tutoring request list page  
+can see brief tutoring request and can go to detail page  
 
- 9. Register as tutee page
+8. Tutoring request detail page  
+detailed informations shown and can accept or decline  
 
- 10. Requested tutoring status page
+6. Tutoring list page  
+can see current tutorings. can go to detail page    
 
- 11. Tutoring matching page
+10. Tutoring detail page  
+detailed information shown. tutee can write, edit, delete review here.  
 
- 12. Tutoring matching result page
+11. Tutoring matching page  
+this works as tutee main page. After sign up or sign in as tutee, he or she come to this page directly, and see tutor recommedation. Tutee can change matching conditions such as subject, gender in this page.  
 
-**Design Details**<br />
+### Frontend Design
+#### Controller
+
+#### Frontend component
+[[images/design/component.png]]
+
+#### Frontend Algorithms
+1. isLoggedIn  
+Check the user is logged in by calling backend api, and redirect to main page if user is not signed
+in.  
+
+2. main  
+
+3. sign_up  
+
+4. profile  
+
+6. edit_profile  
+
+5. request_list  
+
+8. tutoring_list
+onClickTutoring: Tutoring details such as tutor, start date, end date, tuition, schedule are shown. Tutee can write, edit or delete review here. 
+onClickWriteReview:  
+onClickEditReview:  
+onClickDeleteReview:  
+
+7. tutor_recommedation_list  
+
+
+#### Frontend Relations
+
+### Backend Design
+In the backend, we use models from our MVC section.
+Followings are restful APIs.<br />
+
+| Model | API | GET | POST | PUT | DELETE |
+|-------|-----|-----|------|-----|--------|
+| User | /sign_in | x | log-in | x | x |
+| | /sign_up/tutor | x | Create new user as tutor | x | x |
+| | /sign_up/tutee | x | Create new user as tutee | x | x |
+| | /sign_out | log-out | x | x | x |
+| Tutor | /tutor/review/:tutor_id | get comments(reviewed by tutee) | x | x | x |
+| | /tutor/:tutor_id | get informations from tutor_id | x | x | x |
+| | /tutor/schedule/:tutor_id | get schedule from tutor_id | x | edit | x |
+| | /tutor/lesson/:tutor_id/ | get requested lessons from tutor_id | x | x | delete from lists(after accept) |
+| Tutee | /tutee | Create new tutee | x | x | x |
+| | /tutee/:tutee_id | get informations from tutor_id | x | x | x |
+| | /tutee/lesson/:tutee_id | get result from requested lesson from tutee_id | x | x | delete from lists(after payment) |
+
+### Implementation Plan
+By implementation plan below, we divide our works to each person and sprint. All the user stories we wrote are considered to each feature and page. Our basic and key features are lesson matching and schedule uploading. Therefore we are going to implement these features in sprint2,3 and the other features will be implemented in sprint4,5. Order of features are determined by importance to user. 
+ 
+We discussed difficulties on features and mark level of difficulties on each feature by using 1~5 numbers. Each team member should be in charge of the work assigned to the member. 
+ 
+Each page and feature should have testing activities after its implementation sprint.
+
+| Page | Feature | Difficulties | Time(Days) | Sprints | Assignee | Challenge |
+|------|---------|--------------|------------|---------|----------|-----------|
+| Sign in | Displays ID,password tab and also sign in&up buttons | 1 | 1 | 4 | 박현호 | |
+| Sign up for tutor | Make new account(need to check uploaded certificate file) | 3 | 1 | 4 | 이준희 | OCR,Google Map api |
+| Sign up for tutee | Make new account | 1 | 1 | 4 | 손광은 | |
+| Main page(for tutor) | Shows links to profile edit page and requested tutoring status page | 1 | 3 | 2,3 | 손광은,박현호,이준희 | |
+| Main page(for tutee) | Shows links to registering tutee page, profile edit page and tutoring matching page | 1 | 3 | 2,3 | 손광은,박현호 | |
+| Profile edit(for tutor) | Can edit password, id, phonenumber, account number and schedule(also locations of time) | 1 | 3 | 2,3 | 박현호,이준희 | Google Map api |
+| Profile edit(for tutee) | Can edit password, id, phonenumber,, etc | 1 | 3 | 2,3 | 손광은 | |
+| Tutees' request | Page shows the lesson lists from tutee(customers) with details buttons | 1 | 4 | 4 | 박현호 | |
+| Request detail | See details of lessons from tutee and choose accept/reject | 1 | 4 | 4 | 이준희 | |
+| Tutoring matching | Adjust options for lesson matching and choose priorities of them | 2 | 4 | 2,3 | 손광은,이준희 | Algorithm to consider priorities of options |
+| Tutoring matching result | Shows result of Lesson matching. By clicking the lesson, user requests the lesson | 1 | 4 | 4 | 이준희 | |
+| Register as tutee | User can register another tutee to use lesson matching | 1 | 3 | 5 | 박현호 | |
+| Requested tutoring status | User(tutee) can check whether requested lessons are accepted or rejected. Also can go to Payment page | 2 | 3 | 5 | 손광은 | |
+| Payment(for tutee) | Detailed information about payment | 1 | 3 | 5 | 이준희,손광은,박현호 | Additional payment system |
+
+
+### Testing Plan
+#### Unit testing
+As we should test every components and modules, we will test each modules in every sprints. 
+Also, as we divide our code to frontend and backend, we will test them respectively.
+In order to have efficient unit testings, we should prepare mocks and stubs for every tests. 
+We chose python unittest and Jest,Enzyme for frontend.
+we expect the coverage over 80% in all the case.
+
+- Jasmine&Jest&Enzyme/Python unit test<br />
+
+#### Functional testing
+Every APIs should be tested. In sprints 3 and 4, we will cover test on RestfulAPIs. Especially on matching API, we should use a lot of mocked data to cover test.
+
+- Jasmine&Jest&Enzyme/Python unit test<br />
+
+#### Acceptance & integration testing
+
+## Design and planning document grading tips & guidelines(should be deleted before submit)
 In this section go those important facets that are not at the level of “architecture,” such as descriptions of critical algorithms, protocols, and key invariants. Also, wherever possible items should be linked back to your specification. Ideally, you can match up everything in the specification with where it is implemented in the design.
 
 We expect that once this document is completed you will split into subteams to implement the various major components. To be ready for such a split, you need to have a precise idea of how the components are interacting, and how you are going to start implementing them. A complete class-level design might not be always possible so early, but you need to specify at least the API among the major components. Use UML when appropriate.
@@ -43,45 +151,6 @@ If there are messages sent between clients and servers, you should identify **wh
 We expect to see a more refined design for the features to be included in the current sprint, and perhaps a more rough design for the features to be implemented in future sprints.  
 
 If you have considered alternative designs, please describe briefly your reasons for choosing the final design.
-
-**Implementation Plan**<br />
-Break down each user story described in your requirements document into programming tasks. Determine the difficulty of each task, and try to estimate the number of developer-days that the tasks should take. Try to also determine dependencies among tasks. Then, you should list all of the tasks to be done in the current sprint, a preliminary assignment of tasks to people in the group, estimates of the time for each task, dependencies between tasks, and a preliminary division into sprints (e.g., which features are implemented in the first sprint, second sprint, and so on). The plan should be designed to get some prototype system running as quickly as possible and then growing towards to the full project over a sequence of sprints. Please pay extra attention to the dependency relationships between tasks; you will almost certainly run into the situation where one bit isn't done but everything else is waiting for it. In that case, you want to know exactly where resources need to go, and how urgent each bit is (hint: NOT proportional to its size or importance in the whole system).
-
-Try to identify the major risks for the project in general and the plan in particular. Explain what the risks are and discuss how you plan to mitigate them.
-
-
-| Page | Feature | Difficulties | Time(Days) | Sprints | Assignee | Challenge |
-|------|---------|--------------|------------|---------|----------|-----------|
-| Log-in | Displays ID,password tab and also sign in&up buttons | 1 | 1 | 2,3 | | |
-| Sign up for tutor | Make new account(need to check uploaded certificate file) | 3 | 1 | 2,3 | | OCR |
-| Sign up for tutee | Make new account | 1 | 1 | 2,3 | | |
-| Main page(for tutor) | Main page for tutor shows list of buttons about personal informations, lessons and schedule | 1 | 3 | 2,3 | | |
-| Main page(for tutee | Main page for tutee shows list of buttons about personal informations and lessons | 1 | 3 | 2,3 | | |
-| Main page(both) | Display withdrawal&log-out buttons | 1 | 3 | 2,3 | | |
-| Edit personal informations(both) | Can edit password, id, phonenumber, account number,, etc | 1 | 3 | 2,3 | | |
-| Edit Schedule(for tutor) | Tutor can edit schedule(also location) | 2 | 5 | 3,4 | | |
-| Lesson request list(for tutor) | Page shows the lesson lists from tutee(customers). Tutor can click accept/reject buttons | 1 | 4 | 3 | | |
-| Lesson matching(for tutee) | User can adjust options for lesson matching and choose priorities of them | 2 | 4 | 3 | | |
-| Lesson matching result(for tutee) | Shows result of Lesson matching. By clicking the lesson, user requests the lesson | | 1 | 4 | 3 | |
-| Register tutee(for tutee) | User can register another tutee to use lesson matching. | | | | | |
-| Lesson request list(for tutor) | | | | | | |
-| Lesson request list(for tutor) | | | | | | |
-| Payment(for tutee) | Shows detailed information about payment | 1 | 3 | 4 | | additional payment system |
-
-
-**Testing Plan**<br />
-In this section goes a brief description of how you plan to test the system. Thought should be given to how mostly automatic testing can be carried out, so as to maximize the limited number of human hours you will have for testing your system. The effort you put early on on automated testing will pay off when you have to ensure that you are not breaking existing functionality in future sprints.
-Consider the following kinds of testing:
-
-- **Unit testing**: explain for what modules you plan to write unit tests, and what framework you plan to use.<br />
-- **Functional testing**: What APIs you plan to test? How will you test them? What tools you will use? Will you write mocks?<br />
-- **Acceptance & integration testing**: how do you plan to test the user interface and scenarios?<br />
-
-**Registering Issues**<br />
-You have to register Github issues regarding tasks for design, implementation, and testing and mark them with milestones.
-
-**Design and planning document grading guidelines**<br />
-These are the grading guidelines that staff will use to evaluate your document.
 
 | Max points  | Design |
 |-------------|--------|
