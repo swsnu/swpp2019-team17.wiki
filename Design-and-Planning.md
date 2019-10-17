@@ -91,7 +91,13 @@ Followings are restful APIs.<br />
 | | /sign_up/tutor | x | Create new user as tutor | x | x |
 | | /sign_up/tutee | x | Create new user as tutee | x | x |
 | | /sign_out | log-out | x | x | x |
-| add | after | check | mvc | model | |
+| Tutor | /tutor/review/:tutor_id | get comments(reviewed by tutee) | x | x | x |
+| | /tutor/:tutor_id | get informations from tutor_id | x | x | x |
+| | /tutor/schedule/:tutor_id | get schedule from tutor_id | x | edit | x |
+| | /tutor/lesson/:tutor_id/ | get requested lessons from tutor_id | x | x | delete from lists(after accept) |
+| Tutee | /tutee | Create new tutee | x | x | x |
+| | /tutee/:tutee_id | get informations from tutor_id | x | x | x |
+| | /tutee/lesson/:tutee_id | get result from requested lesson from tutee_id | x | x | delete from lists(after payment) |
 
 ### Implementation Plan
 By implementation plan below, we divide our works to each person and sprint. All the user stories we wrote are considered to each feature and page. Our basic and key features are lesson matching and schedule uploading. Therefore we are going to implement these features in sprint2,3 and the other features will be implemented in sprint4,5. Order of features are determined by importance to user. 
