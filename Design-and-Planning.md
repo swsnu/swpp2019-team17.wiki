@@ -3,7 +3,7 @@
 Tutoring Machine
 Design and Planning Document <br />
 10/13/19, <br />
-Version 0.0.2<br />
+Version 0.1.1<br />
 
 
 **System Architecture**<br />
