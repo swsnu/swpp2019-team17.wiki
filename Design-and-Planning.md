@@ -16,45 +16,55 @@ Version 0.2.0<br />
 #### Views
 [[images/design/view_sketch.png]]
 
-1. Sign in page('/')  
-- every user see this page first  
+1. Sign in page('/signin')  
+- The user fills the form to sign in.
+- Provided that all forms are filled, by hitting 'Sign in' button it will redirect to main page for each role.
+- If the user clicks 'Sign up', it leads to Sign Up page.
 
-2. Sign up page('/sign_up')  
-- you can choose to sign up as tutor or tutee, then redirect to each page  
+2. Sign up page('/signup')  
+- The user can choose to sign up as tutor or tutee, then redirect to pages for each role
 
-3. Sign up as tutee page('/sign_up/tutor')
-- input informations 
-- clicks 'sign up' button, then create a new account and navigate to profile page 
+3. Sign up as tutee page('/signup/tutee')
+- Tutee comprises of parent and child. In signup page, tutee can fill their form and add the children into the list
+- As students can register themselves in Tutoring Machine, parent-child allows duplicate.
+- After filling the form, hitting the 'Submit' button leads to Profile Page for Tutee
 
-4. Sign up as tutor page
-input informations  
+4. Sign Up as Tutor Page('/signup/tutor')
+- Tutors' schedule can be put into table form schedule slot.
+- After filling the form, hitting the 'Submit' button leads to Profile Page for Tutor
 
-5. Profile page('/profile')  
-- This works as tutor's main page. After sign up or sign in as tutor, he or she redirect to this page.
+5. Profile Page for Tutee('profile/tutee')
+- This works as tutee's main page. After sign up or sign in as tutee, he or she redirects to this page.
+- Personal information and child shows up
+- If the user clicks 'Profile' button, it navigates to profile edit page.
+- If the user clicks 'Register as Tutee' button, it navigates to register as tutee page.
+
+6. Profile Page('/profile/tutor')  
+- This works as tutor's main page. After sign up or sign in as tutor, he or she redirects to this page.
 - If user clicks 'Profile' button, it navigates to Profile edit page
 - If user clicks 'Tutee request' button, it navigates to Tutoring request list page.  
 
-6. Profile edit page('/profile/edit/:id')  
+6. Profile Edit Page('/profile/edit/:id')  
 - shows profile and can edit informations
-- If user clicks 'submit' button, it navigates to Profile page. 
+- If user clicks 'Submit' button, it navigates to Profile page. 
 
-5. Tutoring request list page  
+5. Tutoring Request List Page  
 - can see brief tutoring request
 - If user clicks 'detail' button, it navigates to Tutoring request detail page. 
 
-8. Tutoring request detail page  
+8. Tutoring Request Detail Page  
 - shows detailed informations about tutoring request 
 - can chose accept / reject, and when user choose, tutee would be notified of the result(accepted/rejected).
 
-6. Tutoring list page  
+6. Tutoring List Page  
 - can see current tutorings.
 - If user clicks 'detail' button, it navigates to Tutoring detail page.   
 
-10. Tutoring detail page  
+10. Tutoring Detail Page  
 - detailed information shown. 
 - tutee can write, edit, delete review here.  
 
-11. Tutoring matching page  
+11. Tutoring Matching Page  
 - this works as tutee main page. After sign up or sign in as tutee, he or she come to this page directly, and see tutor recommedation. 
 - Tutee can change matching conditions such as subject, gender in this page.  
 
