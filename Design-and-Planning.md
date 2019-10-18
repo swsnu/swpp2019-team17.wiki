@@ -16,38 +16,47 @@ Version 0.2.0<br />
 #### Views
 [[images/design/view_sketch.png]]
 
-1. Sign in page  
-every user see this page first  
+1. Sign in page('/')  
+- every user see this page first  
 
-2. Sign up page  
-you can choose to sign up as tutor or tutee, then redirect to each page  
+2. Sign up page('/sign_up')  
+- you can choose to sign up as tutor or tutee, then redirect to each page  
 
-3. Sign up as tutee page
+3. Sign up as tutee page('/sign_up/tutor')
+- input informations 
+- clicks 'sign up' button, then create a new account and navigate to profile page 
+
+4. Sign up as tutor page
 input informations  
 
-4. Sign up as tutor page  
-input informations  
+5. Profile page('/profile')  
+- This works as tutor's main page. After sign up or sign in as tutor, he or she redirect to this page.
+- If user clicks 'Profile' button, it navigates to Profile edit page
+- If user clicks 'Tutee request' button, it navigates to Tutoring request list page.  
 
-5. Profile page  
-This works as tutor's main page. After sign up or sign in as tutor, he or she redirect to this page.  
-
-6. Profile edit page  
-edit profile  
+6. Profile edit page('/profile/edit/:id')  
+- shows profile and can edit informations
+- If user clicks 'submit' button, it navigates to Profile page. 
 
 5. Tutoring request list page  
-can see brief tutoring request and can go to detail page  
+- can see brief tutoring request
+- If user clicks 'detail' button, it navigates to Tutoring request detail page. 
 
 8. Tutoring request detail page  
-detailed informations shown and can accept or decline  
+- shows detailed informations about tutoring request 
+- can chose accept / reject, and when user choose, tutee would be notified of the result(accepted/rejected).
 
 6. Tutoring list page  
-can see current tutorings. can go to detail page    
+- can see current tutorings.
+- If user clicks 'detail' button, it navigates to Tutoring detail page.   
 
 10. Tutoring detail page  
-detailed information shown. tutee can write, edit, delete review here.  
+- detailed information shown. 
+- tutee can write, edit, delete review here.  
 
 11. Tutoring matching page  
-this works as tutee main page. After sign up or sign in as tutee, he or she come to this page directly, and see tutor recommedation. Tutee can change matching conditions such as subject, gender in this page.  
+- this works as tutee main page. After sign up or sign in as tutee, he or she come to this page directly, and see tutor recommedation. 
+- Tutee can change matching conditions such as subject, gender in this page.  
 
 ### Frontend Design
 #### Controller
@@ -140,6 +149,10 @@ Every APIs should be tested. In sprints 3 and 4, we will cover test on RestfulAP
 - Jasmine&Jest&Enzyme/Python unit test<br />
 
 #### Acceptance & integration testing
+We chose cucumber for acceptance test. Also travis CI will help integration testing. As we wrote all the user stories in sprint 1(requirement&specification document), we plan to test them in sprint 4,5.
+
+- Cucumber/Travis CI<br />
+
 
 ## Design and planning document grading tips & guidelines(should be deleted before submit)
 In this section go those important facets that are not at the level of “architecture,” such as descriptions of critical algorithms, protocols, and key invariants. Also, wherever possible items should be linked back to your specification. Ideally, you can match up everything in the specification with where it is implemented in the design.
