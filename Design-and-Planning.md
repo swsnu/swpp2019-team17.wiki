@@ -84,26 +84,36 @@ Version 0.2.0<br />
 
 #### Frontend Algorithms
 1. isLoggedIn  
-Check the user is logged in by calling backend api, and redirect to main page if user is not signed
+- Check the user is logged in by calling backend api, and redirect to main page if user is not signed
 in.  
 
 2. main  
+- onClickSignUpButton: 
+- onClickSignInButton:
 
 3. sign_up  
+- onClickTutorOrTuteeButton:
+- onClickSignUpButton:
 
 4. profile  
+- onClickEditProfileButton:
+- onClickMessageButton:
+- onClickRequestButton:
+- onClickTutoringListButton:
+
+5. request_list
+- onClickAcceptButton:
+- onClickDeclineButton:
 
 6. edit_profile  
-
-5. request_list  
-
-8. tutoring_list
+- onClickConfirmButton:
+ 
+7. tutoring_list
 onClickTutoring: Tutoring details such as tutor, start date, end date, tuition, schedule are shown. Tutee can write, edit or delete review here. 
-onClickWriteReview:  
-onClickEditReview:  
-onClickDeleteReview:  
-
-7. tutor_recommedation_list  
+- onClickWriteReview:  
+- onClickEditReview:  
+- onClickDeleteReview:  
+ 
 
 
 #### Frontend Relations
