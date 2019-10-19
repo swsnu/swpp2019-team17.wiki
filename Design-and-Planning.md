@@ -171,6 +171,8 @@ Each page and feature should have testing activities after its implementation sp
 
 
 ### Testing Plan
+We try to test each unit, component and subsystem. Followings are detailed information of testings.
+
 #### Unit testing
 As we should test every components and modules, we will test each modules in every sprints. 
 Also, as we divide our code to frontend and backend, we will test them respectively.
