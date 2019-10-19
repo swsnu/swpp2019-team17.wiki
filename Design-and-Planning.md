@@ -86,7 +86,7 @@ In Tutoring, status will have value among 'sent', 'accepted', 'declined', 'start
 - The tutee can write, or edit review here by using textbox.
 - By hitting 'Confirm' button, tutee can go to page 13.
 
-15. Tutoring Matching Page('/tutee/recommendation')
+15. Tutoring Matching Page('/recommendation')
 - This works as tutee main page. After sign up or sign in as tutee, he or she come to this page directly, and see tutor recommedation. 
 - Tutee can change matching conditions such as subject, gender in this page.
 
