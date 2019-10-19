@@ -120,6 +120,7 @@ in.
 
 
 #### Frontend Relations
+[[images/desgin/frontend_relation.png]]
 
 ### Backend Design
 In the backend, we use models from our MVC section.
