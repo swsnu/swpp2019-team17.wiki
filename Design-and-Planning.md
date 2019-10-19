@@ -60,26 +60,26 @@ In Tutoring, status will have value among 'sent', 'accepted', 'declined', 'start
 - Contrary to tutees', it has more options for tutors such as editting schedule and bank account.
 - If the user clicks 'Submit' button, it navigates to page 6.
 
-9. Tutoring Request List Page('/tutoring/request/:id')
+9. Tutoring Request List Page('/tutor/request')
 - The tutor can see brief tutoring request.
 - If user clicks 'detail' button, it navigates to page 10. 
 
-10. Tutoring Request Detail Page('/tutoring/request/detail/:id')
+10. Tutoring Request Detail Page('/tutor/request/:id')
 - Detailed informations about tutoring request, such as address and schedule shows up.
 - The tutor can choose accept / reject. Also, when user choose, tutee would be notified of the result(accepted/rejected).
 - If the tutor accepts, it navigates to page 6 and the tutoring schedule adds up to the tutor's schedule.
 - If the tutor declines, it navigates to page 9 and helps the tutor find another one.
 
-11. Tutoring List Page('/tutoring/list/:id')  
+11. Tutoring List Page('/tutee/tutoring')
 - The tutee can see current tutorings.
 - If the user clicks 'Detail' button, it navigates to page 12.   
 
-12. Tutoring Detail Page('/tutoring/list/detail/:id')
+12. Tutoring Detail Page('/tutee/tutoring/:id')
 - Detailed information is shown. 
 - tutee can write, edit, delete review here.  
 
-13. Tutoring Matching Page('/tutoring/matching')  
-- This works as tutees' main page. After sign up or sign in as tutee, he or she come to this page directly, and see tutor recommedation. 
+13. Tutoring Matching Page('/tutee/matching')
+- This works as tutee main page. After sign up or sign in as tutee, he or she come to this page directly, and see tutor recommedation. 
 - Tutee can change matching conditions such as subject, gender in this page.  
 
 ### Frontend Design
@@ -154,25 +154,23 @@ Each page and feature should have testing activities after its implementation sp
 
 | Page | Feature | Difficulties | Time(Days) | Sprints | Assignee | Challenge |
 |------|---------|--------------|------------|---------|----------|-----------|
-| Sign in | Displays ID,password tab and also sign in&up buttons | 1 | 2 | 4 | 박현호 | |
-| Sign up for tutor | Make new account(need to check uploaded certificate file) | 4 | 4 | 4 | 이준희 | OCR,Google Map api |
-| Sign up for tutee | Make new account | 1 | 4 | 4 | 손광은 | |
+| Sign in | Displays ID,password tab and also sign in&up buttons | 1 | 1 | 4 | 박현호 | |
+| Sign up for tutor | Make new account(need to check uploaded certificate file) | 4 | 1 | 4 | 이준희 | OCR,Google Map api |
+| Sign up for tutee | Make new account | 1 | 1 | 4 | 손광은 | |
 | Main page(for tutor) | Shows links to profile edit page and requested tutoring status page | 1 | 3 | 2,3 | 손광은,박현호,이준희 | |
 | Main page(for tutee) | Shows links to registering tutee page, profile edit page and tutoring matching page | 1 | 3 | 2,3 | 손광은,박현호 | |
-| Profile edit(for tutor) | Can edit password, id, phonenumber, account number and schedule(also locations of time) | 3 | 7 | 3 | 박현호,이준희 | Google Map api |
-| Profile edit(for tutee) | Can edit password, id, phonenumber,, etc | 1 | 6 | 5 | 손광은 | |
+| Profile edit(for tutor) | Can edit password, id, phonenumber, account number and schedule(also locations of time) | 2 | 3 | 2,3 | 박현호,이준희 | Google Map api |
+| Profile edit(for tutee) | Can edit password, id, phonenumber,, etc | 1 | 3 | 2,3 | 손광은 | |
 | Tutees' request | Page shows the lesson lists from tutee(customers) with details buttons | 1 | 4 | 4 | 박현호 | |
 | Request detail | See details of lessons from tutee and choose accept/reject | 1 | 4 | 4 | 이준희 | |
-| Tutoring matching | Adjust options for lesson matching and choose priorities of them | 4 | 5 | 3 | 손광은,이준희 | Algorithm to consider priorities of options |
+| Tutoring matching | Adjust options for lesson matching and choose priorities of them | 4 | 4 | 2,3 | 손광은,이준희 | Algorithm to consider priorities of options |
 | Tutoring matching result | Shows result of Lesson matching. By clicking the lesson, user requests the lesson | 1 | 4 | 4 | 이준희 | |
 | Register as tutee | User can register another tutee to use lesson matching | 1 | 3 | 5 | 박현호 | |
 | Requested tutoring status | User(tutee) can check whether requested lessons are accepted or rejected. Also can go to Payment page | 2 | 3 | 5 | 손광은 | |
-| Payment(for tutee) | Detailed information about payment | 1 | 4 | 5 | 이준희,손광은,박현호 | Additional payment system |
+| Payment(for tutee) | Detailed information about payment | 1 | 3 | 5 | 이준희,손광은,박현호 | Additional payment system |
 
 
 ### Testing Plan
-We try to test each unit, component and subsystem. Followings are detailed information of testings.
-
 #### Unit testing
 As we should test every components and modules, we will test each modules in every sprints. 
 Also, as we divide our code to frontend and backend, we will test them respectively.
