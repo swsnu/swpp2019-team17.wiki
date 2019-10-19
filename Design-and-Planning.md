@@ -17,7 +17,7 @@ Version 1.0.0
 [[images/design/erschema.png]]
 In Tutor & Tutee, schedule will be Jsonfield which includes start time, end time, start location, end location.  
 In Tutoring, schedule will be Json field which includes start time, end time, location.  
-In Tutoring, status will have value among 'sent', 'accepted', 'declined', 'started', 'stopped'.  
+Also, status will have value among 'sent', 'accepted', 'declined', 'started', 'stopped'.  
 
 #### Views
 [[images/design/view_sketch.png]]
