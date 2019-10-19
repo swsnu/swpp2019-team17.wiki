@@ -60,26 +60,26 @@ In Tutoring, status will have value among 'sent', 'accepted', 'declined', 'start
 - Contrary to tutees', it has more options for tutors such as editting schedule and bank account.
 - If the user clicks 'Submit' button, it navigates to page 6.
 
-9. Tutoring Request List Page
+9. Tutoring Request List Page('/tutoring/request/:id')
 - The tutor can see brief tutoring request.
 - If user clicks 'detail' button, it navigates to page 10. 
 
-10. Tutoring Request Detail Page
+10. Tutoring Request Detail Page('/tutoring/request/detail/:id')
 - Detailed informations about tutoring request, such as address and schedule shows up.
 - The tutor can choose accept / reject. Also, when user choose, tutee would be notified of the result(accepted/rejected).
 - If the tutor accepts, it navigates to page 6 and the tutoring schedule adds up to the tutor's schedule.
 - If the tutor declines, it navigates to page 9 and helps the tutor find another one.
 
-11. Tutoring List Page  
+11. Tutoring List Page('/tutoring/list/:id')  
 - The tutee can see current tutorings.
 - If the user clicks 'Detail' button, it navigates to page 12.   
 
-12. Tutoring Detail Page  
+12. Tutoring Detail Page('/tutoring/list/detail/:id')
 - Detailed information is shown. 
 - tutee can write, edit, delete review here.  
 
-13. Tutoring Matching Page  
-- This works as tutee main page. After sign up or sign in as tutee, he or she come to this page directly, and see tutor recommedation. 
+13. Tutoring Matching Page('/tutoring/matching')  
+- This works as tutees' main page. After sign up or sign in as tutee, he or she come to this page directly, and see tutor recommedation. 
 - Tutee can change matching conditions such as subject, gender in this page.  
 
 ### Frontend Design
