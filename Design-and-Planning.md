@@ -154,20 +154,20 @@ Each page and feature should have testing activities after its implementation sp
 
 | Page | Feature | Difficulties | Time(Days) | Sprints | Assignee | Challenge |
 |------|---------|--------------|------------|---------|----------|-----------|
-| Sign in | Displays ID,password tab and also sign in&up buttons | 1 | 1 | 4 | 박현호 | |
-| Sign up for tutor | Make new account(need to check uploaded certificate file) | 4 | 1 | 4 | 이준희 | OCR,Google Map api |
-| Sign up for tutee | Make new account | 1 | 1 | 4 | 손광은 | |
+| Sign in | Displays ID,password tab and also sign in&up buttons | 1 | 2 | 4 | 박현호 | |
+| Sign up for tutor | Make new account(need to check uploaded certificate file) | 4 | 4 | 4 | 이준희 | OCR,Google Map api |
+| Sign up for tutee | Make new account | 1 | 4 | 4 | 손광은 | |
 | Main page(for tutor) | Shows links to profile edit page and requested tutoring status page | 1 | 3 | 2,3 | 손광은,박현호,이준희 | |
 | Main page(for tutee) | Shows links to registering tutee page, profile edit page and tutoring matching page | 1 | 3 | 2,3 | 손광은,박현호 | |
-| Profile edit(for tutor) | Can edit password, id, phonenumber, account number and schedule(also locations of time) | 2 | 3 | 2,3 | 박현호,이준희 | Google Map api |
-| Profile edit(for tutee) | Can edit password, id, phonenumber,, etc | 1 | 3 | 2,3 | 손광은 | |
+| Profile edit(for tutor) | Can edit password, id, phonenumber, account number and schedule(also locations of time) | 3 | 7 | 3 | 박현호,이준희 | Google Map api |
+| Profile edit(for tutee) | Can edit password, id, phonenumber,, etc | 1 | 6 | 5 | 손광은 | |
 | Tutees' request | Page shows the lesson lists from tutee(customers) with details buttons | 1 | 4 | 4 | 박현호 | |
 | Request detail | See details of lessons from tutee and choose accept/reject | 1 | 4 | 4 | 이준희 | |
-| Tutoring matching | Adjust options for lesson matching and choose priorities of them | 4 | 4 | 2,3 | 손광은,이준희 | Algorithm to consider priorities of options |
+| Tutoring matching | Adjust options for lesson matching and choose priorities of them | 4 | 5 | 3 | 손광은,이준희 | Algorithm to consider priorities of options |
 | Tutoring matching result | Shows result of Lesson matching. By clicking the lesson, user requests the lesson | 1 | 4 | 4 | 이준희 | |
 | Register as tutee | User can register another tutee to use lesson matching | 1 | 3 | 5 | 박현호 | |
 | Requested tutoring status | User(tutee) can check whether requested lessons are accepted or rejected. Also can go to Payment page | 2 | 3 | 5 | 손광은 | |
-| Payment(for tutee) | Detailed information about payment | 1 | 3 | 5 | 이준희,손광은,박현호 | Additional payment system |
+| Payment(for tutee) | Detailed information about payment | 1 | 4 | 5 | 이준희,손광은,박현호 | Additional payment system |
 
 
 ### Testing Plan
