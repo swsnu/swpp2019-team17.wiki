@@ -1,17 +1,23 @@
 # Tutoring Machine
 ## Design and Planning Document
-10/17/2019<br />
-Version 0.2.0<br />
+10/19/2019  
+Version 1.0.0  
+
 ### Member
 박현호, 손광은, 이준희
+
 ### System Architecture
 #### MVC
 [[images/design/mvc.png]]
+
 #### E-R diagram
 [[images/design/erdiagram.png]]
 
 #### E-R schema diagram
 [[images/design/erschema.png]]
+In Tutor & Tutee, schedule will be Jsonfield which includes start time, end time, start location, end location.
+In Tutoring, schedule will be Json field which includes start time, end time, location.
+In Tutoring, status will have value among 'sent', 'accepted', 'declined', 'started', 'stopped'.
 
 #### Views
 [[images/design/view_sketch.png]]
