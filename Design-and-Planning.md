@@ -6,7 +6,7 @@ Version 0.2.0<br />
 박현호, 손광은, 이준희
 ### System Architecture
 #### MVC
-=======
+[[images/design/mvc.png]]
 #### E-R diagram
 [[images/design/erdiagram.png]]
 
@@ -78,6 +78,7 @@ Version 0.2.0<br />
 
 ### Frontend Design
 #### Controller
+[[images/design/controller.png]]
 
 #### Frontend component
 [[images/design/component.png]]
@@ -105,7 +106,7 @@ in.
 - onClickConfirmButton: Confirm edit
 
 6. tutoring_list
-onClickTutoring: Tutoring details such as tutor, start date, end date, tuition, schedule are shown. Tutee can write, edit or delete review here.
+- onClickTutoring: Tutoring details such as tutor, start date, end date, tuition, schedule are shown. Tutee can write, edit or delete review here.
 - onClickDeleteTutoringButton: Make request to counterpart to delete tutoring. If accepted, tutoring is deleted. 
 - onClickExtendTutoringButton: Make request to counterpart to extend tutoring. If accepted, tutoring is extended.
 
