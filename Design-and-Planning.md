@@ -25,8 +25,8 @@ Version 0.2.0<br />
 - The user can choose to sign up as tutor or tutee, then redirect to pages for each role(3 and 4).
 
 3. Sign up as tutee page('/signup/tutee')
-- Tutee comprises of parent and child. In signup page, tutee can fill their form and add the children into the list.
-- As students can register themselves in Tutoring Machine, parent-child allows duplicate.
+- To be specific, Tutee comprises of manager and tutee. In signup page, tutee can fill their form and add tutees into the list.
+- As students can register themselves in Tutoring Machine, manager-tutee allows duplicate.
 - After filling the form, hitting the 'Submit' button leads to page 5.
 
 4. Sign Up as Tutor Page('/signup/tutor')
@@ -35,7 +35,7 @@ Version 0.2.0<br />
 
 5. Profile Page for Tutee('/profile/tutee')
 - This works as tutee's main page. After sign up or sign in as tutee, he or she redirects to this page.
-- Personal information and child shows up.
+- Personal information and manager's tutees show up.
 - If the user clicks 'Profile' button, it navigates to profile edit page.
 - If the user clicks 'Register as Tutee' button, it navigates to register as tutee page.
 
@@ -46,7 +46,7 @@ Version 0.2.0<br />
 
 7. Profile Edit Page for Tutee('/profile/tutee/edit/:id')  
 - The page shows profile, thus it can edit information.
-- The user can add children to the list, and any other personal information such as phone number.
+- The user can add tutee to the list as a tutee manager, and any other personal information such as phone number.
 - If the user clicks 'Submit' button, it navigates to page 5.
 
 8. Profile Edit Page for Tutor('/profile/tutor/edit/:id')
