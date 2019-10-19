@@ -39,48 +39,56 @@ In Tutoring, status will have value among 'sent', 'accepted', 'declined', 'start
 - Tutors' schedule can be put into table form schedule slot.
 - After filling the form, hitting the 'Submit' button leads to page 6.
 
-5. Profile Page for Tutee('/profile/tutee')
+5. Profile Page for Tutee('/tutee/:tutee_id')
 - This works as tutee's main page. After sign up or sign in as tutee, he or she redirects to this page.
 - Personal information and manager's tutees show up.
 - If the user clicks 'Profile' button, it navigates to profile edit page.
 - If the user clicks 'Register as Tutee' button, it navigates to register as tutee page.
 
-6. Profile Page for Tutor('/profile/tutor')
+6. Profile Page for Tutor('/tutor/:tutor_id')
 - This works as tutor's main page. After sign up or sign in as tutor, he or she redirects to this page.
 - If the user clicks 'Profile' button, it navigates to Profile edit page.
 - If the user clicks 'Tutee request' button, it navigates to Tutoring request list page.  
 
-7. Profile Edit Page for Tutee('/profile/tutee/edit/:id')  
+7. Profile Edit Page for Tutee('/tutee/:tutee_id/edit')  
 - The page shows profile, thus it can edit information.
 - The user can add tutee to the list as a tutee manager, and any other personal information such as phone number.
 - If the user clicks 'Submit' button, it navigates to page 5.
 
-8. Profile Edit Page for Tutor('/profile/tutor/edit/:id')
+8. Profile Edit Page for Tutor('/tutor/:tutor_id/edit')
 - The page shows tutors' profile and edit information.
 - Contrary to tutees', it has more options for tutors such as editting schedule and bank account.
 - If the user clicks 'Submit' button, it navigates to page 6.
 
-9. Tutoring Request List Page('/tutor/request')
+9. Tutoring Request List Page('/tutor/tutoring/:tutor_id')
 - The tutor can see brief tutoring request.
 - If user clicks 'detail' button, it navigates to page 10. 
 
-10. Tutoring Request Detail Page('/tutor/request/:id')
+10. Tutoring Request Detail Page('/tutor/tutoring/:tutor_id/:request_id')
 - Detailed informations about tutoring request, such as address and schedule shows up.
 - The tutor can choose accept / reject. Also, when user choose, tutee would be notified of the result(accepted/rejected).
 - If the tutor accepts, it navigates to page 6 and the tutoring schedule adds up to the tutor's schedule.
 - If the tutor declines, it navigates to page 9 and helps the tutor find another one.
 
-11. Tutoring List Page('/tutee/tutoring')
+11. Tutoring List Page('/tutee/tutoring/:tutee_id')
 - The tutee can see current tutorings.
 - If the user clicks 'Detail' button, it navigates to page 12.   
 
-12. Tutoring Detail Page('/tutee/tutoring/:id')
+12. Tutoring Detail Page('/tutee/tutoring/:tutee_id/:request_id')
 - Detailed information is shown. 
-- tutee can write, edit, delete review here.  
+- tutee can write, edit, delete review through page 13.
 
-13. Tutoring Matching Page('/tutee/matching')
+13. Review Page for Tutee('/tutee/review/:tutee_id')
+- The tutee can see their previous reviews.
+- By hitting 'Edit' and 'Write' button below, it navigates to page 14.
+
+14. Review Edit/Write Page for Tutee('/tutee/review/:tutee_id/edit', '/tutee/review/:tutee_id/write))
+- The tutee can write, or edit review here by using textbox.
+- By hitting 'Confirm' button, tutee can go to page 13.
+
+15. Tutoring Matching Page('/tutee/recommendation')
 - This works as tutee main page. After sign up or sign in as tutee, he or she come to this page directly, and see tutor recommedation. 
-- Tutee can change matching conditions such as subject, gender in this page.  
+- Tutee can change matching conditions such as subject, gender in this page.
 
 ### Frontend Design
 #### Controller
