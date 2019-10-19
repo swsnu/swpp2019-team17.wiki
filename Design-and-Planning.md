@@ -88,32 +88,34 @@ Version 0.2.0<br />
 in.  
 
 2. main  
-- onClickSignUpButton: 
-- onClickSignInButton:
+- onClickSignInButton: If properly logged in, tutee redirect to tutor recommendation page, and tutor redirect to profile page
 
 3. sign_up  
-- onClickTutorOrTuteeButton:
-- onClickSignUpButton:
+- onClickTutorOrTuteeButton: Render different input for tutor and tutee
+- onClickAddTuteeButton: Render input for another tutee
 
 4. profile  
-- onClickEditProfileButton:
-- onClickMessageButton:
-- onClickRequestButton:
-- onClickTutoringListButton:
+- onClickEditProfileButton: Redirect to edit profile page
+- onClickTutoringButton: Redirect to tutoring list page
+- onClickRequestListButton: Redirect to request list page
 
-5. request_list
-- onClickAcceptButton:
-- onClickDeclineButton:
+5. edit_profile  
+- onClickAddTutee: Render input for another tutee
+- onClickDeleteTutee: Delete tutee
+- onClickConfirmButton: Confirm edit
 
-6. edit_profile  
-- onClickConfirmButton:
- 
-7. tutoring_list
-onClickTutoring: Tutoring details such as tutor, start date, end date, tuition, schedule are shown. Tutee can write, edit or delete review here. 
-- onClickWriteReview:  
-- onClickEditReview:  
-- onClickDeleteReview:  
- 
+6. tutoring_list
+onClickTutoring: Tutoring details such as tutor, start date, end date, tuition, schedule are shown. Tutee can write, edit or delete review here.
+- onClickDeleteTutoringButton: Make request to counterpart to delete tutoring. If accepted, tutoring is deleted. 
+- onClickExtendTutoringButton: Make request to counterpart to extend tutoring. If accepted, tutoring is extended.
+
+7. request_list
+- onClickAcceptButton: Accept the request
+- onClickDeclineButton: Decline the request
+
+8. tutor_recommendation_list
+- onClickTutor: Tutee can see more details such as tutor's profile, available time, reviews.
+- onClickRequestButton: Tutee can send request to the tutor.
 
 
 #### Frontend Relations
