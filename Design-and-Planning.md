@@ -25,8 +25,8 @@ Version 0.2.0<br />
 - The user can choose to sign up as tutor or tutee, then redirect to pages for each role(3 and 4).
 
 3. Sign up as tutee page('/signup/tutee')
-- Tutee comprises of parent and child. In signup page, tutee can fill their form and add the children into the list.
-- As students can register themselves in Tutoring Machine, parent-child allows duplicate.
+- To be specific, Tutee comprises of manager and tutee. In signup page, tutee can fill their form and add tutees into the list.
+- As students can register themselves in Tutoring Machine, manager-tutee allows duplicate.
 - After filling the form, hitting the 'Submit' button leads to page 5.
 
 4. Sign Up as Tutor Page('/signup/tutor')
@@ -35,7 +35,7 @@ Version 0.2.0<br />
 
 5. Profile Page for Tutee('/profile/tutee')
 - This works as tutee's main page. After sign up or sign in as tutee, he or she redirects to this page.
-- Personal information and child shows up.
+- Personal information and manager's tutees show up.
 - If the user clicks 'Profile' button, it navigates to profile edit page.
 - If the user clicks 'Register as Tutee' button, it navigates to register as tutee page.
 
@@ -46,7 +46,7 @@ Version 0.2.0<br />
 
 7. Profile Edit Page for Tutee('/profile/tutee/edit/:id')  
 - The page shows profile, thus it can edit information.
-- The user can add children to the list, and any other personal information such as phone number.
+- The user can add tutee to the list as a tutee manager, and any other personal information such as phone number.
 - If the user clicks 'Submit' button, it navigates to page 5.
 
 8. Profile Edit Page for Tutor('/profile/tutor/edit/:id')
@@ -126,18 +126,17 @@ Followings are restful APIs.<br />
 
 | Model | API | GET | POST | PUT | DELETE |
 |-------|-----|-----|------|-----|--------|
-| User | /sign_in | x | log-in | x | x |
+| User | /sign_in | x | Log in | x | x |
 | | /sign_up/tutor | x | Create new user as tutor | x | x |
-| | /sign_up/tutee | x | Create new user as tutee | x | x |
+| | /sign_up/tutee_manager | x | Create new user as tutee_manager | x | x |
 | | /sign_out | log-out | x | x | x |
-| Tutor | /tutor/review/:tutor_id | get comments(reviewed by tutee) | x | x | x |
-| | /tutor/:tutor_id | get informations from tutor_id | x | x | x |
-| | /tutor/schedule/:tutor_id | get schedule from tutor_id | x | edit | x |
-| | /tutor/lesson/:tutor_id/ | get requested lessons from tutor_id | x | x | delete from lists(after accept) |
+| Tutor | /tutor/:tutor_id | get tutor informations | x | edit tutor informations | x |
+| | /tutor/review/:tutor_id | get reviews | x | x | x |
+| | /tutor/tutoring/:tutor_id/ | get tutorings tutor teaches | x | edit tutorings(accept, decline, extend, stop) | delete tutoring |
 | Tutee | /tutee | Create new tutee | x | x | x |
-| | /tutee/:tutee_id | get informations from tutor_id | x | x | x |
-| | /tutee/lesson/:tutee_id | get result from requested lesson from tutee_id | x | x | delete from lists(after payment) |
-
+| | /tutee/:tutee_id | get tutee informations | x | x | x |
+| | /tutee/tutoring/:tutee_id | get tutorings tutee takes | make tutoring request to tutor | x | x |
+| | /tutee/review/:tutee_id | get reviews | x | edit reviews | delete reviews |
 ### Implementation Plan
 By implementation plan below, we divide our works to each person and sprint. All the user stories we wrote are considered to each feature and page. Our basic and key features are lesson matching and schedule uploading. Therefore we are going to implement these features in sprint2,3 and the other features will be implemented in sprint4,5. Order of features are determined by importance to user. 
  
