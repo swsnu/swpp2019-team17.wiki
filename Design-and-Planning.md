@@ -8,7 +8,7 @@ Version 1.0.0
 
 ### System Architecture
 #### MVC
-[[images/design/mvc.png]]
+[[images/design/mvc.PNG]]
 
 #### E-R diagram
 [[images/design/erdiagram.png]]
@@ -84,7 +84,7 @@ In Tutoring, status will have value among 'sent', 'accepted', 'declined', 'start
 
 ### Frontend Design
 #### Controller
-[[images/design/controller.png]]
+[[images/design/controller.PNG]]
 
 #### Frontend component
 [[images/design/component.png]]
@@ -126,7 +126,7 @@ in.
 
 
 #### Frontend Relations
-[[images/desgin/frontend_relation.png]]
+[[images/design/frontend_relation.png]]
 
 ### Backend Design
 In the backend, we use models from our MVC section.
