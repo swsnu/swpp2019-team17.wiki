@@ -1,15 +1,17 @@
-# CONTENT
-## features to implement:<br/>
-1. sign in&up as tutee_manager
-2. register tutee
-3. tutoring matching system
+# Mid Presentation
+## Structure<br/>
+1. short description(1 min)
+2. Demo (3~4 min)
+3. Q&A session(3 min)
 
-## deadlines for implementations:<br/>
-1. 11.02(sat)//need backend models,views
-2. 11.03(sun)
-3. 11.04(mon)
+## Live Demo objectives
+* main features of our service
+* showing discriminate things of our tutoring machine 
 
-## practice for demo<br/>
-11.04(mon) 6:30 pm 
-presentation practice for demo & final testing for feature implementations.
-
+### Schedule<br/>
+* features to implement
+ - 1. sign in&up as tutee_manager => 11.02(sat)
+ - 2. register tutee => 11.03(sun)
+ - 3. tutoring matching system => 11.04(mon)
+* offline practice
+ - 11.04(mon) 7pm => test for laptop in room 302-408 & presentation practice
