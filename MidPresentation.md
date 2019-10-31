@@ -1,7 +1,7 @@
-*content
+###content
 
-features to implement:
+##features to implement:<br/>
 
-deadlines for implementations:
+##deadlines for implementations:<br/>
 
-any practice for demo:
+##any practice for demo:<br/>
