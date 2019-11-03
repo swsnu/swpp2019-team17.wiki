@@ -142,17 +142,17 @@ Followings are restful APIs.<br />
 
 | Model | API | GET | POST | PUT | DELETE |
 |-------|-----|-----|------|-----|--------|
-| User | /sign_in | x | Log in | x | x |
-| | /sign_up/tutor | x | Create new user as tutor | x | x |
-| | /sign_up/tutee_manager | x | Create new user as tutee_manager | x | x |
-| | /sign_out | log-out | x | x | x |
-| Tutor | /tutor/:tutor_id | get tutor informations | x | edit tutor informations | x |
-| | /tutor/review/:tutor_id | get reviews | x | x | x |
+| User | /sign_in/ | x | Log in | x | x |
+| | /sign_up/tutor/ | x | Create new user as tutor | x | x |
+| | /sign_up/tutee_manager/ | x | Create new user as tutee_manager | x | x |
+| | /sign_out/ | log-out | x | x | x |
+| Tutor | /tutor/:tutor_id/ | get tutor informations | x | edit tutor informations | x |
+| | /tutor/review/:tutor_id/ | get reviews | x | x | x |
 | | /tutor/tutoring/:tutor_id/ | get tutorings tutor teaches | x | edit tutorings(accept, decline, extend, stop) | delete tutoring |
-| Tutee | /tutee | Create new tutee | x | x | x |
-| | /tutee/:tutee_id | get tutee informations | x | x | x |
-| | /tutee/tutoring/:tutee_id | get tutorings tutee takes | make tutoring request to tutor | x | x |
-| | /tutee/review/:tutee_id | get reviews | x | edit reviews | delete reviews |
+| Tutee | /tutee | x | Create new tutee | x | x |
+| | /tutee/:tutee_id/ | get tutee informations | x | edit tutee informations | delete tutee |
+| | /tutee/tutoring/:tutee_id/ | get tutorings tutee takes | make tutoring request to tutor | x | x |
+| | /tutee/review/:tutee_id/ | get reviews | x | edit reviews | delete reviews |
 ### Implementation Plan
 By implementation plan below, we divide our works to each person and sprint. All the user stories we wrote are considered to each feature and page. Our basic and key features are lesson matching and schedule uploading. Therefore we are going to implement these features in sprint2,3 and the other features will be implemented in sprint4,5. Order of features are determined by importance to user. 
  
