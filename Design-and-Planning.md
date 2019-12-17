@@ -194,9 +194,9 @@ Every APIs should be tested. In sprints 3 and 4, we will cover test on RestfulAP
 - Jasmine&Jest&Enzyme/Python unit test<br />
 
 #### Acceptance & integration testing
-We chose cucumber for acceptance test. Also travis CI will help integration testing. As we wrote all the user stories in sprint 1(requirement&specification document), we plan to test them in sprint 4,5.
+Travis CI will help integration testing. As we wrote all the user stories in sprint 1(requirement&specification document), we plan to test them in sprint 4,5.
 
-- Cucumber/Travis CI<br />
+- Travis CI<br />
 
 
 ## Design and planning document grading tips & guidelines(should be deleted before submit)

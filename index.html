@@ -77,14 +77,13 @@
           <div class="repository-content">
             <div id="readme" class="readme boxed-group clearfix announce instapaper_body md">
               
-              
               <article class="markdown-body entry-content" itemprop="text" id="grip-content">
                 <h1>
 <a id="user-content-tutoring-machine" class="anchor" href="#tutoring-machine" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Tutoring Machine</h1>
 <h2>
 <a id="user-content-design-and-planning-document" class="anchor" href="#design-and-planning-document" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Design and Planning Document</h2>
-<p>10/17/2019<br>
-Version 0.2.0<br></p>
+<p>10/19/2019<br>
+Version 1.0.0</p>
 <h3>
 <a id="user-content-member" class="anchor" href="#member" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Member</h3>
 <p>박현호, 손광은, 이준희</p>
@@ -92,16 +91,19 @@ Version 0.2.0<br></p>
 <a id="user-content-system-architecture" class="anchor" href="#system-architecture" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>System Architecture</h3>
 <h4>
 <a id="user-content-mvc" class="anchor" href="#mvc" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>MVC</h4>
-<p>=======</p>
+<p><img src="images/design/mvc.PNG"/></p>
 <h4>
 <a id="user-content-e-r-diagram" class="anchor" href="#e-r-diagram" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>E-R diagram</h4>
-<img src="./images/design/erdiagram.png"/><p>[[images/design/erdiagram.png]]</p>
+<p><img src="images/design/erdiagram.png"/></p>
 <h4>
 <a id="user-content-e-r-schema-diagram" class="anchor" href="#e-r-schema-diagram" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>E-R schema diagram</h4>
-<p>[[images/design/erschema.png]]</p>
+<p><img src="images/design/erschema.png"/>
+In Tutor &amp; Tutee, schedule will be Jsonfield which includes start time, end time, start location, end location.<br>
+In Tutoring, schedule will be Json field which includes start time, end time, location.<br>
+Also, status will have value among 'sent', 'accepted', 'declined', 'started', 'stopped'.</p>
 <h4>
 <a id="user-content-views" class="anchor" href="#views" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Views</h4>
-<p>[[images/design/view_sketch.png]]</p>
+<p><img src="images/design/view_sketch.png"/></p>
 <ol>
 <li>Sign in page('/signin')</li>
 </ol>
@@ -120,8 +122,8 @@ Version 0.2.0<br></p>
 <li>Sign up as tutee page('/signup/tutee')</li>
 </ol>
 <ul>
-<li>Tutee comprises of parent and child. In signup page, tutee can fill their form and add the children into the list.</li>
-<li>As students can register themselves in Tutoring Machine, parent-child allows duplicate.</li>
+<li>To be specific, Tutee comprises of manager and tutee. In signup page, tutee can fill their form and add tutees into the list.</li>
+<li>As students can register themselves in Tutoring Machine, manager-tutee allows duplicate.</li>
 <li>After filling the form, hitting the 'Submit' button leads to page 5.</li>
 </ul>
 <ol start="4">
@@ -132,16 +134,16 @@ Version 0.2.0<br></p>
 <li>After filling the form, hitting the 'Submit' button leads to page 6.</li>
 </ul>
 <ol start="5">
-<li>Profile Page for Tutee('/profile/tutee')</li>
+<li>Profile Page for Tutee('/tutee/:tutee_id')</li>
 </ol>
 <ul>
 <li>This works as tutee's main page. After sign up or sign in as tutee, he or she redirects to this page.</li>
-<li>Personal information and child shows up.</li>
+<li>Personal information and manager's tutees show up.</li>
 <li>If the user clicks 'Profile' button, it navigates to profile edit page.</li>
 <li>If the user clicks 'Register as Tutee' button, it navigates to register as tutee page.</li>
 </ul>
 <ol start="6">
-<li>Profile Page for Tutor('/profile/tutor')</li>
+<li>Profile Page for Tutor('/tutor/:tutor_id')</li>
 </ol>
 <ul>
 <li>This works as tutor's main page. After sign up or sign in as tutor, he or she redirects to this page.</li>
@@ -149,15 +151,15 @@ Version 0.2.0<br></p>
 <li>If the user clicks 'Tutee request' button, it navigates to Tutoring request list page.</li>
 </ul>
 <ol start="7">
-<li>Profile Edit Page for Tutee('/profile/tutee/edit/:id')</li>
+<li>Profile Edit Page for Tutee('/tutee/:tutee_id/edit')</li>
 </ol>
 <ul>
 <li>The page shows profile, thus it can edit information.</li>
-<li>The user can add children to the list, and any other personal information such as phone number.</li>
+<li>The user can add tutee to the list as a tutee manager, and any other personal information such as phone number.</li>
 <li>If the user clicks 'Submit' button, it navigates to page 5.</li>
 </ul>
 <ol start="8">
-<li>Profile Edit Page for Tutor('/profile/tutor/edit/:id')</li>
+<li>Profile Edit Page for Tutor('/tutor/:tutor_id/edit')</li>
 </ol>
 <ul>
 <li>The page shows tutors' profile and edit information.</li>
@@ -165,14 +167,14 @@ Version 0.2.0<br></p>
 <li>If the user clicks 'Submit' button, it navigates to page 6.</li>
 </ul>
 <ol start="9">
-<li>Tutoring Request List Page</li>
+<li>Tutoring Request List Page('/tutor/tutoring/:tutor_id')</li>
 </ol>
 <ul>
 <li>The tutor can see brief tutoring request.</li>
 <li>If user clicks 'detail' button, it navigates to page 10.</li>
 </ul>
 <ol start="10">
-<li>Tutoring Request Detail Page</li>
+<li>Tutoring Request Detail Page('/tutor/tutoring/:tutor_id/:request_id')</li>
 </ol>
 <ul>
 <li>Detailed informations about tutoring request, such as address and schedule shows up.</li>
@@ -181,21 +183,35 @@ Version 0.2.0<br></p>
 <li>If the tutor declines, it navigates to page 9 and helps the tutor find another one.</li>
 </ul>
 <ol start="11">
-<li>Tutoring List Page</li>
+<li>Tutoring List Page('/tutee/tutoring/:tutee_id')</li>
 </ol>
 <ul>
 <li>The tutee can see current tutorings.</li>
 <li>If the user clicks 'Detail' button, it navigates to page 12.</li>
 </ul>
 <ol start="12">
-<li>Tutoring Detail Page</li>
+<li>Tutoring Detail Page('/tutee/tutoring/:tutee_id/:request_id')</li>
 </ol>
 <ul>
 <li>Detailed information is shown.</li>
-<li>tutee can write, edit, delete review here.</li>
+<li>tutee can write, edit, delete review through page 13.</li>
 </ul>
 <ol start="13">
-<li>Tutoring Matching Page</li>
+<li>Review Page for Tutee('/tutee/review/:tutee_id')</li>
+</ol>
+<ul>
+<li>The tutee can see their previous reviews.</li>
+<li>By hitting 'Edit' and 'Write' button below, it navigates to page 14.</li>
+</ul>
+<ol start="14">
+<li>Review Edit/Write Page for Tutee('/tutee/review/:tutee_id/edit', '/tutee/review/:tutee_id/write))</li>
+</ol>
+<ul>
+<li>The tutee can write, or edit review here by using textbox.</li>
+<li>By hitting 'Confirm' button, tutee can go to page 13.</li>
+</ul>
+<ol start="15">
+<li>Tutoring Matching Page('/recommendation')</li>
 </ol>
 <ul>
 <li>This works as tutee main page. After sign up or sign in as tutee, he or she come to this page directly, and see tutor recommedation.</li>
@@ -205,9 +221,10 @@ Version 0.2.0<br></p>
 <a id="user-content-frontend-design" class="anchor" href="#frontend-design" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Frontend Design</h3>
 <h4>
 <a id="user-content-controller" class="anchor" href="#controller" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Controller</h4>
+<p><img src="images/design/controller.PNG/"></p>
 <h4>
 <a id="user-content-frontend-component" class="anchor" href="#frontend-component" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Frontend component</h4>
-<p>[[images/design/component.png]]</p>
+<p><img src="images/design/component.png"/></p>
 <h4>
 <a id="user-content-frontend-algorithms" class="anchor" href="#frontend-algorithms" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Frontend Algorithms</h4>
 <ol>
@@ -221,49 +238,56 @@ in.</li>
 <li>main</li>
 </ol>
 <ul>
-<li>onClickSignUpButton:</li>
-<li>onClickSignInButton:</li>
+<li>onClickSignInButton: If properly logged in, tutee redirect to tutor recommendation page, and tutor redirect to profile page</li>
 </ul>
 <ol start="3">
 <li>sign_up</li>
 </ol>
 <ul>
-<li>onClickTutorOrTuteeButton:</li>
-<li>onClickSignUpButton:</li>
+<li>onClickTutorOrTuteeButton: Render different input for tutor and tutee</li>
+<li>onClickAddTuteeButton: Render input for another tutee</li>
 </ul>
 <ol start="4">
 <li>profile</li>
 </ol>
 <ul>
-<li>onClickEditProfileButton:</li>
-<li>onClickMessageButton:</li>
-<li>onClickRequestButton:</li>
-<li>onClickTutoringListButton:</li>
+<li>onClickEditProfileButton: Redirect to edit profile page</li>
+<li>onClickTutoringButton: Redirect to tutoring list page</li>
+<li>onClickRequestListButton: Redirect to request list page</li>
 </ul>
 <ol start="5">
-<li>request_list</li>
-</ol>
-<ul>
-<li>onClickAcceptButton:</li>
-<li>onClickDeclineButton:</li>
-</ul>
-<ol start="6">
 <li>edit_profile</li>
 </ol>
 <ul>
-<li>onClickConfirmButton:</li>
+<li>onClickAddTutee: Render input for another tutee</li>
+<li>onClickDeleteTutee: Delete tutee</li>
+<li>onClickConfirmButton: Confirm edit</li>
 </ul>
-<ol start="7">
-<li>tutoring_list
-onClickTutoring: Tutoring details such as tutor, start date, end date, tuition, schedule are shown. Tutee can write, edit or delete review here.</li>
+<ol start="6">
+<li>tutoring_list</li>
 </ol>
 <ul>
-<li>onClickWriteReview:</li>
-<li>onClickEditReview:</li>
-<li>onClickDeleteReview:</li>
+<li>onClickTutoring: Tutoring details such as tutor, start date, end date, tuition, schedule are shown. Tutee can write, edit or delete review here.</li>
+<li>onClickDeleteTutoringButton: Make request to counterpart to delete tutoring. If accepted, tutoring is deleted.</li>
+<li>onClickExtendTutoringButton: Make request to counterpart to extend tutoring. If accepted, tutoring is extended.</li>
+</ul>
+<ol start="7">
+<li>request_list</li>
+</ol>
+<ul>
+<li>onClickAcceptButton: Accept the request</li>
+<li>onClickDeclineButton: Decline the request</li>
+</ul>
+<ol start="8">
+<li>tutor_recommendation_list</li>
+</ol>
+<ul>
+<li>onClickTutor: Tutee can see more details such as tutor's profile, available time, reviews.</li>
+<li>onClickRequestButton: Tutee can send request to the tutor.</li>
 </ul>
 <h4>
 <a id="user-content-frontend-relations" class="anchor" href="#frontend-relations" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Frontend Relations</h4>
+<p><img src="images/design/frontend_relation.png"/></p>
 <h3>
 <a id="user-content-backend-design" class="anchor" href="#backend-design" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Backend Design</h3>
 <p>In the backend, we use models from our MVC section.
@@ -284,7 +308,7 @@ Followings are restful APIs.<br></p>
 <td>User</td>
 <td>/sign_in</td>
 <td>x</td>
-<td>log-in</td>
+<td>Log in</td>
 <td>x</td>
 <td>x</td>
 </tr>
@@ -298,9 +322,9 @@ Followings are restful APIs.<br></p>
 </tr>
 <tr>
 <td></td>
-<td>/sign_up/tutee</td>
+<td>/sign_up/tutee_manager</td>
 <td>x</td>
-<td>Create new user as tutee</td>
+<td>Create new user as tutee_manager</td>
 <td>x</td>
 <td>x</td>
 </tr>
@@ -314,35 +338,27 @@ Followings are restful APIs.<br></p>
 </tr>
 <tr>
 <td>Tutor</td>
-<td>/tutor/review/:tutor_id</td>
-<td>get comments(reviewed by tutee)</td>
-<td>x</td>
-<td>x</td>
-<td>x</td>
-</tr>
-<tr>
-<td></td>
 <td>/tutor/:tutor_id</td>
-<td>get informations from tutor_id</td>
+<td>get tutor informations</td>
+<td>x</td>
+<td>edit tutor informations</td>
+<td>x</td>
+</tr>
+<tr>
+<td></td>
+<td>/tutor/review/:tutor_id</td>
+<td>get reviews</td>
 <td>x</td>
 <td>x</td>
 <td>x</td>
 </tr>
 <tr>
 <td></td>
-<td>/tutor/schedule/:tutor_id</td>
-<td>get schedule from tutor_id</td>
+<td>/tutor/tutoring/:tutor_id/</td>
+<td>get tutorings tutor teaches</td>
 <td>x</td>
-<td>edit</td>
-<td>x</td>
-</tr>
-<tr>
-<td></td>
-<td>/tutor/lesson/:tutor_id/</td>
-<td>get requested lessons from tutor_id</td>
-<td>x</td>
-<td>x</td>
-<td>delete from lists(after accept)</td>
+<td>edit tutorings(accept, decline, extend, stop)</td>
+<td>delete tutoring</td>
 </tr>
 <tr>
 <td>Tutee</td>
@@ -355,18 +371,26 @@ Followings are restful APIs.<br></p>
 <tr>
 <td></td>
 <td>/tutee/:tutee_id</td>
-<td>get informations from tutor_id</td>
+<td>get tutee informations</td>
 <td>x</td>
 <td>x</td>
 <td>x</td>
 </tr>
 <tr>
 <td></td>
-<td>/tutee/lesson/:tutee_id</td>
-<td>get result from requested lesson from tutee_id</td>
+<td>/tutee/tutoring/:tutee_id</td>
+<td>get tutorings tutee takes</td>
+<td>make tutoring request to tutor</td>
 <td>x</td>
 <td>x</td>
-<td>delete from lists(after payment)</td>
+</tr>
+<tr>
+<td></td>
+<td>/tutee/review/:tutee_id</td>
+<td>get reviews</td>
+<td>x</td>
+<td>edit reviews</td>
+<td>delete reviews</td>
 </tr>
 </tbody>
 </table>
@@ -400,7 +424,7 @@ Followings are restful APIs.<br></p>
 <tr>
 <td>Sign up for tutor</td>
 <td>Make new account(need to check uploaded certificate file)</td>
-<td>3</td>
+<td>4</td>
 <td>1</td>
 <td>4</td>
 <td>이준희</td>
@@ -436,7 +460,7 @@ Followings are restful APIs.<br></p>
 <tr>
 <td>Profile edit(for tutor)</td>
 <td>Can edit password, id, phonenumber, account number and schedule(also locations of time)</td>
-<td>1</td>
+<td>2</td>
 <td>3</td>
 <td>2,3</td>
 <td>박현호,이준희</td>
@@ -472,7 +496,7 @@ Followings are restful APIs.<br></p>
 <tr>
 <td>Tutoring matching</td>
 <td>Adjust options for lesson matching and choose priorities of them</td>
-<td>2</td>
+<td>4</td>
 <td>4</td>
 <td>2,3</td>
 <td>손광은,이준희</td>
@@ -544,110 +568,7 @@ we expect the coverage over 80% in all the case.</p>
 </li>
 </ul>
 <h2>
-<a id="user-content-design-and-planning-document-grading-tips--guidelinesshould-be-deleted-before-submit" class="anchor" href="#design-and-planning-document-grading-tips--guidelinesshould-be-deleted-before-submit" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>Design and planning document grading tips &amp; guidelines(should be deleted before submit)</h2>
-<p>In this section go those important facets that are not at the level of “architecture,” such as descriptions of critical algorithms, protocols, and key invariants. Also, wherever possible items should be linked back to your specification. Ideally, you can match up everything in the specification with where it is implemented in the design.</p>
-<p>We expect that once this document is completed you will split into subteams to implement the various major components. To be ready for such a split, you need to have a precise idea of how the components are interacting, and how you are going to start implementing them. A complete class-level design might not be always possible so early, but you need to specify at least the API among the major components. Use UML when appropriate.</p>
-<p>If there are messages sent between clients and servers, you should identify <strong>what messages and what data they contain, and in what format, and in what order they should be sent.</strong></p>
-<p>We expect to see a more refined design for the features to be included in the current sprint, and perhaps a more rough design for the features to be implemented in future sprints.</p>
-<p>If you have considered alternative designs, please describe briefly your reasons for choosing the final design.</p>
-<table>
-<thead>
-<tr>
-<th>Max points</th>
-<th>Design</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>8</td>
-<td>Are all parts of the document in agreement with the product requirements?</td>
-</tr>
-<tr>
-<td>10</td>
-<td>Is the architecture of the system described, with the major components and their interfaces?</td>
-</tr>
-<tr>
-<td>10</td>
-<td>Are all the external interfaces to the system specified in detail?</td>
-</tr>
-<tr>
-<td>10</td>
-<td>Are the major internal interfaces (e.g., client-server) specified in detail?</td>
-</tr>
-<tr>
-<td>8</td>
-<td>Is there sufficient detail in the design to start Iteration 1?</td>
-</tr>
-<tr>
-<td>4</td>
-<td>Is there reasonable detail in the design for features in future iterations?</td>
-</tr>
-<tr>
-<td></td>
-<td><strong>Planning</strong></td>
-</tr>
-<tr>
-<td>8</td>
-<td>Is the plan for Iteration 1 sufficiently complete to start the implementation ?</td>
-</tr>
-<tr>
-<td>4</td>
-<td>Are the subteams identified and has enough thought been given to parallelization of effort and team dependencies?</td>
-</tr>
-<tr>
-<td>4</td>
-<td>Is there a discussion of the risks associated with this plan?</td>
-</tr>
-<tr>
-<td>4</td>
-<td>Are the testing activities scheduled at the appropriate times?</td>
-</tr>
-<tr>
-<td></td>
-<td><strong>Testing</strong></td>
-</tr>
-<tr>
-<td>5</td>
-<td>Does the design take into account testability of the various units, components, and subsystems ?</td>
-</tr>
-<tr>
-<td>4</td>
-<td>Is there a discussion of how unit testing will be done?</td>
-</tr>
-<tr>
-<td>6</td>
-<td>Is there a discussion of how functional (API) testing will be done automatically?</td>
-</tr>
-<tr>
-<td>4</td>
-<td>Is there a discussion of how acceptance/integration testing will be done?</td>
-</tr>
-<tr>
-<td></td>
-<td><strong>Clarity</strong></td>
-</tr>
-<tr>
-<td>4</td>
-<td>Is the solution at a fairly consistent and appropriate level of detail?</td>
-</tr>
-<tr>
-<td>4</td>
-<td>Is the solution clear enough to be turned over to an independent group for implementation and still be understood?</td>
-</tr>
-<tr>
-<td>5</td>
-<td>Is the document making good use of semi-formal notation (UML, diagrams, etc)</td>
-</tr>
-<tr>
-<td>4</td>
-<td>Is the document identifying common architectural or design patterns, where appropriate?</td>
-</tr>
-<tr>
-<td>4</td>
-<td>Is the document carefully written, without typos and grammatical errors?</td>
-</tr>
-</tbody>
-</table>
+
 
               </article>
             </div>
